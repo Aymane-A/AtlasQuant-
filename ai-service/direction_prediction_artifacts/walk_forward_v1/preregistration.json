@@ -1,0 +1,30 @@
+{
+  "data_sha256": "97a5632c4c436077ab4d5e41f898fc55447bb6a832d680b51443953aa0e70991",
+  "files": {
+    "src/direction_prediction/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/direction_prediction/__main__.py": "84b6d10bee842be22129b1c30200513facc948b719b06f2d5401ea0e7e314f3a",
+    "src/direction_prediction/baselines.py": "97907cf3d382a88ee0f0074411d8e510d88355514a28e5b372973cf7d57e7be1",
+    "src/direction_prediction/bootstrap.py": "8a92721968731acdd3de4effbdb549f5ae0884511c5d5e6b068711a6c4c053d7",
+    "src/direction_prediction/config.py": "d1eeec5effa6c641535e20273bf11ec587e0e74f602022eb8c40b4eeadfbf64b",
+    "src/direction_prediction/data.py": "97ec2dbf6dabbe0838fe3f223013ced464f69a6c6e3855a265937fb9af6aea1a",
+    "src/direction_prediction/features.py": "805372b0f99e3d36221b2a517d2796a94c7432d06ccc9926f520f01eaa061d6c",
+    "src/direction_prediction/labels.py": "fcfb444b36351d0a10dde7aa05d240c1b946e71dd0d2bc730f1b7e487bb14db8",
+    "src/direction_prediction/metrics.py": "aa70586224edb2b6e4a81f49a1cd41b10dab5c4ac919ac0f924608afc1d43465",
+    "src/direction_prediction/models.py": "7f64d1dcf08d1d1c60c363e3552bda3bb0b25c2bfd207e59d3c6f632bead5231",
+    "src/direction_prediction/preregister.py": "c23541afc15410361ada267956fd22bdb1e8e1a5139bf28a961829b806229ccc",
+    "src/direction_prediction/PROTOCOL.md": "b15d8975d52db3b1b1be33e57d592d8476ffd69c865c94c354b4afc5a7cfbcf7",
+    "src/direction_prediction/PROTOCOL_PHASE2.md": "b0d6f53a74501bcfeadef1c72ec974df8c69c2da29804d167f0f82aaa72110dd",
+    "src/direction_prediction/splits.py": "1635c7f17ba891b6402c42d86f97ad546fa4733cf5073a5e1b4fb9442c1ab2d1",
+    "src/direction_prediction/validation.py": "c6b4f827cf74aace8af31f99be650dcb9358deea03eedef9bcb08ca19a65c656",
+    "requirements-direction-lock.txt": "49bd326d1f3ab25120dedc6343b1a71ca5629f4c9235455afc913ee89ba5e7c7",
+    "tests/direction_prediction/test_phase1.py": "02e6d1757a2026a930e9964ce2598768e290c71c443c0ca6d73f3401eb29a1a2",
+    "tests/direction_prediction/test_phase2.py": "07f0ad0144eade21897caab96beb440c5b154ae80db7a0cd39cc8b68cc398898"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]"
+}

@@ -1,1 +1,3 @@
 ai-service/models/*.json text eol=lf
+
+/ai-service/requirements-direction-lock.txt -text
