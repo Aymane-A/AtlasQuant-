@@ -1,0 +1,27 @@
+{
+  "frozen_at": "2026-12-07 11:33:12.850579+00:00",
+  "start": "2026-12-08 00:00:00+00:00",
+  "end": "2027-02-06 00:00:00+00:00",
+  "manifest": {
+    ".github/workflows/anomaly-shadow.yml": "7a9601fe3900ca68a88e2af89e859622a08dbd4902e72921269bfbaf49d0549b",
+    "ai-service/anomaly_ops/.gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "ai-service/anomaly_ops/detector/detector.json": "f3a3ca000ba4e423d2ae62d3e22905a3c14ad6c9a13f5b44ea71264392469c81",
+    "ai-service/anomaly_ops/detector/iforest.pkl": "10b728272b3fda16e4c94ac3ad8a9c15ee21ff54ba36a44ca0493fd18d6cf08f",
+    "ai-service/anomaly_ops/fetch_candles.py": "7933806155c347918ab982fad318ac5963f687d449dc453c74c8dd9b15cbb25f",
+    "ai-service/anomaly_ops/requirements.txt": "227172d22ae2fda0f5d347053dd1b09933651944bc8ad9045eb6350e4bd8b980",
+    "ai-service/data/raw/BTCUSDT_1h_raw.csv": "97a5632c4c436077ab4d5e41f898fc55447bb6a832d680b51443953aa0e70991",
+    "ai-service/src/anomaly_detection/__init__.py": "b13c383fb13b525ca9a69069d2ec0dd6e9ecd83de02de9c3858814b3aa70a315",
+    "ai-service/src/anomaly_detection/__main__.py": "83b6028e72c67ff2e6f630b5bd0f8aed726cf7bed1d4cae29a472342328b0def",
+    "ai-service/src/anomaly_detection/config.py": "1abe884866d9f5bc03ce99ebd3e7de070829f6bb379d23e153f7f1cbc8bb6c38",
+    "ai-service/src/anomaly_detection/data.py": "c41372edaa329657ab01fbfcc432115e79478380e6e74f3c79f5eea985716324",
+    "ai-service/src/anomaly_detection/detectors.py": "5011282025efb090b6eba44775f96a105ff52e2da37dd8b3355a8534a8bf2053",
+    "ai-service/src/anomaly_detection/features.py": "abbc8d169af41a9dede9d857019dea1d656686b0e9dc2a7eddd4be19db3fee8b",
+    "ai-service/src/anomaly_detection/frozen.py": "3b9e47f4a415530cb150387b343849b95f7221bddfe974729f59837b01fc3d35",
+    "ai-service/src/anomaly_detection/pipeline.py": "52e1c172fdd58dd12b5ec4dc8702575cd4c6c6a6ad791a556e80920b7b807dc8",
+    "ai-service/src/anomaly_detection/shadow.py": "a364837b2c56917375acf4e27166f3e9cc5126bdec438e4756aff2bdb365b0e3",
+    "ai-service/src/anomaly_detection/store.py": "9517121007a9f171fbdbafd8f18229af011db6e240c8b569f5230d519b126ec4",
+    "ai-service/src/anomaly_detection/validation.py": "4da73f4198e1aab9411c43faa6cb36eb25820a46fc4525143b69bcc2c4105d4f"
+  },
+  "protocol_sha256": "c24c6c83ccd105c204e596c3e36245f7e68314f13d4083c0d6f944972668a883",
+  "script_sha256": "b1d7f52cff1cbe1b06915417432d66969ff16075d2066731a58eb3ae95d7c83d"
+}
