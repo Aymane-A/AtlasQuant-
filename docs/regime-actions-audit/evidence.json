@@ -1,0 +1,122 @@
+{
+  "automation_operational": false,
+  "phase": "stopped before workflow implementation",
+  "frozen_verification": {
+    "candidate": "core_hmm_5",
+    "artifact_version": "129529e9b41acd8a",
+    "model_file_sha256": "8d19780c541fd3f4582d13df3b362946a9290c9924b252f0f5a0f66c1accc719",
+    "protocol_canonical_sha256": "ccd1cc6a0dc0d41c4accfc6a0255b4678af615ca0b7c133704d4d1744f97960c",
+    "protocol_file_sha256": "8398236ecde137b527f7b40ddc9a9a41b2acfc56342d1061aa42ffb4a8e056ef",
+    "feature_configuration_sha256": "ab85b9e18c646e809c32e1081837c8b366603ca9eebe16b9b605f4991850418f",
+    "all_expected_hashes_match": true
+  },
+  "protected_files_checked": 1035,
+  "protected_differences": [],
+  "frozen_source_differences": [],
+  "existing_state_sha256": {
+    "ENGINEERING_REPORT.md": "fbc4586b0c6f7d64d6311827bf6f15b01b1bdc061df7d527ab83759fb41e4159",
+    "checkpoints/runner.lock": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "commissioning/1eadfedaf5374d5193e48fb6046890d4.json": "2c7d60455d7683184933b2e5a95b9421aca745a665eb540bc5b903cc683ab8eb",
+    "config/created_files.json": "2d5c6033b222a042872861d67e814d540f4e3602feff6ea812528e57c0ef36d5",
+    "config/handoff_integrity.json": "ea0faaa660cc9f2e5fc10abfab5bd25d257f3f32fa08503b208930fd695f3f63",
+    "config/PLAN.md": "3a6c5ccb5b080fb4a182f8567031f71f6fb28812efa35b492fc05741041f73ed",
+    "config/protection_baseline.json": "6c0dc81af83720ffc69019b47998ca463ac9652728fbf5222ce773f275d73049",
+    "config/protocol.json": "8398236ecde137b527f7b40ddc9a9a41b2acfc56342d1061aa42ffb4a8e056ef",
+    "config/remote_monitor.json": "569b56a94cfc5aa87b75d61e87395dbc958b1b3b376bcba9ba2bd4f1e328fe47",
+    "config/tests.txt": "eaf20026df03517bdcc08b4c59aea0300347d56f18084c809c7b9041e2ada30c",
+    "data_quality/1eadfedaf5374d5193e48fb6046890d4.json": "45f00c081ae36a580877d86147ea9ba166a2a8b4669d395a7f2c9966c4434292",
+    "data_quality/historical_overlap_20261113T173029869917.json": "a2bd742e9e258d2594ec85b0b1215879edc7e8a9b8897c28d28bfc3cd2f81648",
+    "monitoring_logs/09deae01a1434fcdb49a0745c8eec1ae.json": "62dcbd6b4c87ed41e46ff86db0264097206ad4c54c3ed709b39dd8d2402c87e6",
+    "monitoring_logs/0acf734ed65349f792f8f590ff369e1a.json": "92115b537fc280f868b5968712e881ab9dae2ce981bacbd0e6aa83d58e150a19",
+    "monitoring_logs/c41f7d27d31f494898c6e00240a96755.json": "6dfe62cfb1c00cdd3bccaefaa566fc0a0a67521bebbcf42bf3980d353f4aeed1",
+    "monitoring_logs/c59179ded4284cad98a8b57d0f86e304.json": "7d0d9af0ad5e13fc7438f015bae71fb6ea698cc1739162295799d12f258a32b3",
+    "monitoring_logs/cee97b76dd1249a7b1ff3834bf1f6b05.json": "4e76a42235dbdab4bf7825e6194e2b283235ffea4735c7fb4aace6e270bf7b2f",
+    "monitoring_logs/d8bb9c1466ec4f618a2707e56502d85a.json": "7027c41ec779635d105b3db35a38bec4fd9403ddf5402f74c67307d3e006b05e",
+    "monitoring_logs/e0c653e0c6094060b8b828e8bf6ece6e.json": "04fa432ffcd637559ae9e8d880ed130efa027815626978abdca17ac80c4dd6fd",
+    "reliability/20261113T173055536138.json": "a8d8968941766f0a99efb94d830e18edcfa2fc1747b1edd7cbad41a6b44ef192",
+    "reliability/20261113T173055753737.json": "149a866a726cbb8e3e76bf337b7f8dffcd4ec43a5612ad70f67a9404983b9d11",
+    "reliability/20261113T173545751183.json": "c24f6530d9aec9e652d26b0faca7d3a26fb25cda247affc3370d39b856397e85",
+    "reliability/20261113T173724653662.json": "1fff30b8a47d726be17410bfa5ce720c12d4eb9d352ef979f597bd973f8e14fe",
+    "reliability/20261113T173724759343.json": "4dda792be7dd888c01cb41185a7048cf930cc87d8bd0c647a14682af9c9b694d",
+    "data_quality/snapshots/1eadfedaf5374d5193e48fb6046890d4.json": "b4835a71dc5127936f4efbda4c894ae0c40f1a1b2184b6b1a1eadf2eaae6858e"
+  },
+  "prospective_prediction_files": 0,
+  "linux": {
+    "native_test_executed": false,
+    "posix_source_lookup_mismatches": [
+      {
+        "protocol_key": "prospective\\protocol.py",
+        "posix_lookup": "prospective\\protocol.py",
+        "posix_components": [
+          "prospective\\protocol.py"
+        ]
+      },
+      {
+        "protocol_key": "prospective\\reports.py",
+        "posix_lookup": "prospective\\reports.py",
+        "posix_components": [
+          "prospective\\reports.py"
+        ]
+      },
+      {
+        "protocol_key": "prospective\\runner.py",
+        "posix_lookup": "prospective\\runner.py",
+        "posix_components": [
+          "prospective\\runner.py"
+        ]
+      },
+      {
+        "protocol_key": "prospective\\sources.py",
+        "posix_lookup": "prospective\\sources.py",
+        "posix_components": [
+          "prospective\\sources.py"
+        ]
+      },
+      {
+        "protocol_key": "prospective\\storage.py",
+        "posix_lookup": "prospective\\storage.py",
+        "posix_components": [
+          "prospective\\storage.py"
+        ]
+      },
+      {
+        "protocol_key": "prospective\\__init__.py",
+        "posix_lookup": "prospective\\__init__.py",
+        "posix_components": [
+          "prospective\\__init__.py"
+        ]
+      },
+      {
+        "protocol_key": "prospective\\__main__.py",
+        "posix_lookup": "prospective\\__main__.py",
+        "posix_components": [
+          "prospective\\__main__.py"
+        ]
+      }
+    ],
+    "result": "Standard Ubuntu checkout cannot pass the unchanged verifier"
+  },
+  "persistence": {
+    "authoritative_remote_store_configured": false,
+    "local_atomic_publication_is_remote_durability": false,
+    "interruption_window": "After local prediction publication and before any later remote upload/commit",
+    "result": "No-loss recovery on destruction of an ephemeral runner is not established"
+  },
+  "schedule": {
+    "proposed_utc_cron": [
+      "10-59/5 0 * * *",
+      "*/5 1 * * *",
+      "0 2 * * *"
+    ],
+    "frozen_deadline": "02:00:00 UTC",
+    "final_slot_limit": "A successful prediction must finish by 02:00:00; an attempt starting at 02:00 cannot finish within the window"
+  },
+  "runtime_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "requests": "2.34.2",
+    "threadpoolctl": "3.7.0"
+  }
+}

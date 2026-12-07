@@ -1,0 +1,39 @@
+{
+  "first_as_of": "2026-10-11T22:00:00+00:00",
+  "last_as_of": "2026-12-07T07:00:00+00:00",
+  "rows_logged": 1342,
+  "rows_live": 1342,
+  "rows_backfill": 0,
+  "rows_without_realized_yet_or_invalid": 24,
+  "availability_live": 0.9911373707533235,
+  "model_hashes": [
+    "7d5796e6d449"
+  ],
+  "rows_evaluated": 1318,
+  "span_days": 55.375,
+  "mae_har_lad": 0.0019807894626011065,
+  "mae_persistence": 0.002450671782805997,
+  "mae_har_rv": 0.002004492424567701,
+  "improvement_vs_persistence": 0.19173612864097184,
+  "ratio_vs_har_rv": 0.9881750802965961,
+  "coverage_range_90": 0.8512898330804249,
+  "bias": -0.18047240106597484,
+  "qlike_har_lad": 0.7095333215865378,
+  "qlike_har_rv": 0.5777200437935398,
+  "share_forecast_below_realized": 0.5424886191198786,
+  "improvement_vs_persistence_ci95_block24h": [
+    0.04337640843706353,
+    0.29432201217012577
+  ],
+  "improvement_vs_har_rv_ci95_block24h": [
+    -0.04298845867542843,
+    0.06721713114764176
+  ],
+  "conditions": {
+    "1_beats_persistence": true,
+    "2_not_worse_than_1.02x_har_rv": true,
+    "3_coverage_80_95": true,
+    "4_availability_95": true
+  },
+  "verdict": "INTERIM (55.4 of 56 days; no verdict yet, do not stop early)"
+}
