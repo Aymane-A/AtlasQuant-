@@ -5,3 +5,5 @@ ai-service/models/*.json text eol=lf
 /ai-service/src/direction_prediction/*.py text eol=lf
 /ai-service/src/direction_prediction/*.md text eol=lf
 /ai-service/tests/direction_prediction/*.py text eol=lf
+
+/ai-service/direction_prediction_artifacts/walk_forward_v1/** -text
