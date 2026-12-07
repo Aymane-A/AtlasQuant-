@@ -1,39 +1,39 @@
 {
   "first_as_of": "2026-10-10T22:00:00+00:00",
-  "last_as_of": "2026-11-05T15:00:00+00:00",
-  "rows_logged": 618,
-  "rows_live": 583,
-  "rows_backfill": 35,
+  "last_as_of": "2026-12-07T07:00:00+00:00",
+  "rows_logged": 1378,
+  "rows_live": 1342,
+  "rows_backfill": 36,
   "rows_without_realized_yet_or_invalid": 24,
-  "availability_live": 0.9433656957928802,
+  "availability_live": 0.9738751814223512,
   "model_hashes": [
     "7d5796e6d449"
   ],
-  "rows_evaluated": 594,
-  "span_days": 24.708333333333332,
-  "mae_har_lad": 0.0010149805659356633,
-  "mae_persistence": 0.001368533234637726,
-  "mae_har_rv": 0.0011128913218961594,
-  "improvement_vs_persistence": 0.2583442329010403,
-  "ratio_vs_har_rv": 0.9120212782379555,
-  "coverage_range_90": 0.9242424242424242,
-  "bias": -0.04319241275851893,
-  "qlike_har_lad": 0.3428185001118114,
-  "qlike_har_rv": 0.303952459515331,
-  "share_forecast_below_realized": 0.45286195286195285,
+  "rows_evaluated": 1354,
+  "span_days": 56.375,
+  "mae_har_lad": 0.0019542952523878623,
+  "mae_persistence": 0.0024324369751407655,
+  "mae_har_rv": 0.0019726577149078808,
+  "improvement_vs_persistence": 0.19656900780552927,
+  "ratio_vs_har_rv": 0.9906915110608148,
+  "coverage_range_90": 0.8545051698670606,
+  "bias": -0.18173629126191337,
+  "qlike_har_lad": 0.699594298746345,
+  "qlike_har_rv": 0.5679970717948275,
+  "share_forecast_below_realized": 0.55096011816839,
   "improvement_vs_persistence_ci95_block24h": [
-    0.1240011284006136,
-    0.3782164370315807
+    0.04690467928376635,
+    0.29401409696084524
   ],
   "improvement_vs_har_rv_ci95_block24h": [
-    -0.0008952967399234687,
-    0.20515386431704952
+    -0.04670826504248449,
+    0.06268993941142542
   ],
   "conditions": {
     "1_beats_persistence": true,
     "2_not_worse_than_1.02x_har_rv": true,
     "3_coverage_80_95": true,
-    "4_availability_95": false
+    "4_availability_95": true
   },
-  "verdict": "INTERIM (24.7 of 56 days; no verdict yet, do not stop early)"
+  "verdict": "PASS"
 }
