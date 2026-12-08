@@ -1,0 +1,87 @@
+{
+  "training_reference_in_sample": {
+    "robust_severity": {
+      "counts": {
+        "Normal": 8723,
+        "Elevated": 36,
+        "Extreme": 1
+      },
+      "scored": 8760,
+      "alert_rate": 0.004223744292237443
+    },
+    "iforest_severity": {
+      "counts": {
+        "Normal": 8672,
+        "Elevated": 79,
+        "Extreme": 9
+      },
+      "scored": 8760,
+      "alert_rate": 0.01004566210045662
+    },
+    "severity": {
+      "counts": {
+        "Normal": 8655,
+        "Elevated": 95,
+        "Extreme": 10
+      },
+      "scored": 8760,
+      "alert_rate": 0.011986301369863013
+    }
+  },
+  "post_training": {
+    "robust_severity": {
+      "counts": {
+        "Normal": 1605,
+        "Elevated": 14
+      },
+      "scored": 1619,
+      "alert_rate": 0.008647313156269302
+    },
+    "iforest_severity": {
+      "counts": {
+        "Normal": 1546,
+        "Elevated": 48,
+        "Extreme": 25
+      },
+      "scored": 1619,
+      "alert_rate": 0.045089561457689935
+    },
+    "severity": {
+      "counts": {
+        "Normal": 1546,
+        "Elevated": 48,
+        "Extreme": 25
+      },
+      "scored": 1619,
+      "alert_rate": 0.045089561457689935
+    }
+  },
+  "dec03_06": {
+    "robust_severity": {
+      "counts": {
+        "Normal": 91,
+        "Elevated": 5
+      },
+      "scored": 96,
+      "alert_rate": 0.052083333333333336
+    },
+    "iforest_severity": {
+      "counts": {
+        "Normal": 38,
+        "Elevated": 35,
+        "Extreme": 23
+      },
+      "scored": 96,
+      "alert_rate": 0.6041666666666666
+    },
+    "severity": {
+      "counts": {
+        "Normal": 38,
+        "Elevated": 35,
+        "Extreme": 23
+      },
+      "scored": 96,
+      "alert_rate": 0.6041666666666666
+    }
+  }
+}
