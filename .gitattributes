@@ -19,3 +19,8 @@ ai-service/models/*.json text eol=lf
 /ai-service/src/direction_policy_recovery/** -text
 /ai-service/tests/direction_policy_recovery/** -text
 /ai-service/direction_prediction_artifacts/policy_v2/** -text
+
+# Model 2 frozen artifacts - preserve exact bytes
+/ai-service/regime_detection_artifacts/historical_v2/selected_model.json -text
+/ai-service/regime_detection_artifacts/prospective_30d/config/protocol.json -text
+/ai-service/src/regime_detection/features.py -text

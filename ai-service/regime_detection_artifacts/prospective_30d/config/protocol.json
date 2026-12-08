@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "registered_at": "2026-11-13T17:30:02.177366+00:00",
+  "first_day": "2026-11-14",
+  "target_valid_days": 30,
+  "slot_minutes_utc": 10,
+  "deadline_minutes_utc": 120,
+  "retry_seconds": 300,
+  "model_version": "129529e9b41acd8a",
+  "model_sha256": "8d19780c541fd3f4582d13df3b362946a9290c9924b252f0f5a0f66c1accc719",
+  "source_hashes": {
+    "config.py": "fc976ab9e38845c483713b7fd2199b4e330b5a797c2c8d5240b3fabeea281339",
+    "data.py": "8dad312d15f00b1ce54239759498477f3c66724ec9fff2d8d0299006858d53d0",
+    "evaluation.py": "e0b4059f4dd8d81727a25507ed1e030aa9594992f46085056c9bf8d76a3a94db",
+    "experiment.py": "cb8bb88959fb8e4d195330c9fb721bf9c291baac63dfa9b86a1b2b639a74db91",
+    "features.py": "fbc84e9a0799509c8219a27a42a0c8241bc752e8b5edf820aa8faa749e947c39",
+    "labeling.py": "4855525597505080833163549978f5272174dc69315828fd52ed9285db439846",
+    "live.py": "b7c40496d1fcacc09ed47fffcc542c288866ee8dfe858d67dea36674f3493871",
+    "models.py": "d9678b2a0af13dc871575fdd79505ca3301ecac2f4a2448c4ee15b05edb1ebb1",
+    "reporting.py": "45da6c0f5abab8f4cf8af22018ba32e224f542706b0e49273af69b1061870630",
+    "shadow.py": "e149935f68896a8bc23e9014a9f957fa02d99cf483586c5b2ce78931e2d31dec",
+    "training.py": "a2391355182c106d4dce05f5061bfaf565fada1935b7bc0595a4b98805999437",
+    "__init__.py": "353f078240bcb24f6ed46238542c87cf5b8a40ee0663c60868d312728fffa1de",
+    "__main__.py": "a7d6e2268dc27b02d6e0b67cddd61a51eb77cc05ad3ad5424f4e1849f3c0dbd9",
+    "prospective\\protocol.py": "97d5f06abb16692281a62c100e45c799b7e24f74894e7bcc1e5506e4b847338e",
+    "prospective\\reports.py": "66568c8d4f9b34cffe686def51bb10a8c6eca38086ebe4972aadc8ef9bd95c35",
+    "prospective\\runner.py": "ffaf962f6e5b57ce54c2ccab7dbc2f79dff14ba0b6f313709533c44251345be9",
+    "prospective\\sources.py": "b0ccef25a00c1ed7c54e293fa45623b359fbc6e2e66786601a899a46af05fac1",
+    "prospective\\storage.py": "8b12de882ae5a5e8a3349da6d145a251e12f8ff39d430545c4161519aacd9eec",
+    "prospective\\__init__.py": "38495abf2507074b2a72309bf270db37fbc0066adcd8faee1cfd6ed39b4b55a6",
+    "prospective\\__main__.py": "413e108d8cc8f4f6f027117b27ff5956b22cc53929e86e8009c3d710b31e3109"
+  },
+  "runtime_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "requests": "2.34.2",
+    "threadpoolctl": "3.7.0"
+  },
+  "feature_configuration_hash": "ab85b9e18c646e809c32e1081837c8b366603ca9eebe16b9b605f4991850418f",
+  "source_parity": {
+    "relative_tolerance": 1e-07,
+    "price_absolute_tolerance": 1e-07,
+    "volume_absolute_tolerance": 1e-05
+  },
+  "warning_rules": {
+    "confidence_jump": 0.25,
+    "switch_fraction_7d": 0.5,
+    "persistent_days": 7,
+    "unknown_fraction": 0.25,
+    "minimum_warning_days": 7
+  },
+  "completion": "30 distinct valid scheduled days; preserve gaps; no backfill",
+  "data_source": "Binance public daily OHLCV; hourly OHLCV used only for parity and diagnostics",
+  "historical_reproduction": {
+    "rows": 420,
+    "regimes_match": true,
+    "states_match": true,
+    "max_probability_error": 1.1102230246251565e-16,
+    "model_sha256": "8d19780c541fd3f4582d13df3b362946a9290c9924b252f0f5a0f66c1accc719",
+    "dataset_sha256": "97a5632c4c436077ab4d5e41f898fc55447bb6a832d680b51443953aa0e70991"
+  },
+  "protocol_hash": "ccd1cc6a0dc0d41c4accfc6a0255b4678af615ca0b7c133704d4d1744f97960c"
+}
