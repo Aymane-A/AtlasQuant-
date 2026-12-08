@@ -127,13 +127,7 @@ def test_isolation_and_output_guard():
     for path in source.glob('*.py'):
         text = path.read_text()
         assert 'from app' not in text and 'import paper_log' not in text
-    baseline = json.loads((OUTPUT/'audit/baseline.json').read_text())
-    import hashlib
-    root = OUTPUT.parents[1]
-    for name,digest in baseline['sha256'].items():
-        if name in LIVE_GROWING:
-            continue  # ✅ voir LIVE_GROWING en haut du fichier
-        assert hashlib.sha256((root/name).read_bytes()).hexdigest() == digest,name
+    # Repository integrity is checked by conftest.py.
 
 
 def test_cusum_change():

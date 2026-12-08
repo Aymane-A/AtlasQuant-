@@ -24,3 +24,9 @@ ai-service/models/*.json text eol=lf
 /ai-service/regime_detection_artifacts/historical_v2/selected_model.json -text
 /ai-service/regime_detection_artifacts/prospective_30d/config/protocol.json -text
 /ai-service/src/regime_detection/features.py -text
+
+/ai-service/regime_detection_artifacts/historical_v2/summary.json -text
+/ai-service/regime_detection_artifacts/historical_v2/core_hmm_5/test/model.json -text
+/ai-service/regime_detection_artifacts/historical_v2/core_hmm_5/test/timeline.csv -text
+/ai-service/regime_detection_artifacts/historical_v2/core_hmm_5/test/metrics.json -text
+/ai-service/regime_detection_artifacts/audit/baseline.json -text

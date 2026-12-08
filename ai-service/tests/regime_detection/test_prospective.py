@@ -146,11 +146,7 @@ def test_atomic_no_overwrite_and_isolation(tmp_path):
     with lock(tmp_path):
         with pytest.raises(OSError):
             with lock(tmp_path): pass
-    original=read(OUTPUT/'audit/baseline.json')
-    for name,sha in original['sha256'].items():
-        if name in LIVE_GROWING:
-            continue  # ✅ voir LIVE_GROWING en haut du fichier
-        assert prot.sha(OUTPUT.parents[1]/name)==sha
+    # Repository integrity is checked by conftest.py.
 
 
 def test_source_parity_and_closed_timestamp_validation():
