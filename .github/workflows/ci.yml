@@ -83,4 +83,4 @@ jobs:
           cache-dependency-path: ai-service/requirements.txt
       # requirements.txt is a Windows pip freeze: drop the Windows-only packages.
       - run: grep -viE '^(pywinpty|colorama)==' requirements.txt > /tmp/requirements-ci.txt && pip install -r /tmp/requirements-ci.txt
-      - run: python -m pytest -q tests
+      - run: python -m pytest -q --import-mode=importlib tests
