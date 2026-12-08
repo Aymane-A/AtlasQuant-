@@ -1,0 +1,22 @@
+{
+  "verdict": "NO_WINNER",
+  "selected": null,
+  "gate_checks": {
+    "D1": {
+      "all_folds_selected": false
+    },
+    "D2": {
+      "all_folds_selected": false
+    },
+    "D3": {
+      "all_folds_selected": false
+    },
+    "D4": {
+      "all_folds_selected": false
+    },
+    "D5": {
+      "all_folds_selected": false
+    }
+  },
+  "n": 21694
+}
