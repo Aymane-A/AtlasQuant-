@@ -1,0 +1,37 @@
+{
+  "status": "draft_data_audit_only",
+  "sha256": "97a5632c4c436077ab4d5e41f898fc55447bb6a832d680b51443953aa0e70991",
+  "raw_rows": 59128,
+  "grid_rows": 59160,
+  "missing_hours": 32,
+  "invalid_or_missing_rows": 34,
+  "first": "2020-01-01 00:00:00+00:00",
+  "last": "2026-09-30 23:00:00+00:00",
+  "development_eligible": 45549,
+  "development_classes": {
+    "0": 24463,
+    "1": 10920,
+    "-1": 10166
+  },
+  "features": [
+    "ret_1",
+    "ret_4",
+    "ret_12",
+    "ret_24",
+    "rv_24",
+    "rv_72",
+    "rv_168",
+    "range",
+    "body",
+    "volume_ratio",
+    "trend_24",
+    "trend_72",
+    "trend_168",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}
