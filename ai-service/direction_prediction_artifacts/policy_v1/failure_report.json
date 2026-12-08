@@ -1,0 +1,1 @@
+{"status":"EXECUTION_FAILED","completed_outer_folds":0,"sklearn":"1.9.1","error":"ValueError: The classes, [2], are not in class_weight","source":"User supplied terminal traceback and directory listing, 2026-12-08","gate2b":"NOT_EVALUATED"}

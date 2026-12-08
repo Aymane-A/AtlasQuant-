@@ -1,0 +1,1 @@
+Technical recovery only. Preserve original files. Run tests before freeze. Use python -m src.direction_policy_recovery freeze --data data/raw/BTCUSDT_1h_raw.csv --accept-protocol; output policy_v2. Do not run until remote integrity verified.

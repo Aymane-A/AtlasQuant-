@@ -15,3 +15,7 @@ ai-service/models/*.json text eol=lf
 /ai-service/src/direction_policy/** -text
 /ai-service/tests/direction_policy/** -text
 /ai-service/direction_prediction_artifacts/policy_v1/** -text
+
+/ai-service/src/direction_policy_recovery/** -text
+/ai-service/tests/direction_policy_recovery/** -text
+/ai-service/direction_prediction_artifacts/policy_v2/** -text
