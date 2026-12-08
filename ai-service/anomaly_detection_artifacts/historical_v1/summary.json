@@ -1,0 +1,153 @@
+{
+  "status": "experimental; descriptive only; no labeled ground truth, accuracy, or trading benefit established",
+  "expected_elevated_rate_if_stationary": 0.010000000000000009,
+  "thresholds": {
+    "elevated": 10.709947992522359,
+    "extreme": 32.544060587643045,
+    "rows": 34658
+  },
+  "results": {
+    "train": {
+      "rows": 35496,
+      "start": "2020-01-01 00:00:00+00:00",
+      "end": "2024-01-18 23:00:00+00:00",
+      "status_counts": {
+        "ok": 34658,
+        "warmup": 444,
+        "missing_features": 394
+      },
+      "robust": {
+        "scored_rows": 34658,
+        "elevated_or_higher_rate": 0.010012118414218939,
+        "extreme_rate": 0.0010098678515782793,
+        "episodes": 134,
+        "mean_episode_hours": 2.888059701492537,
+        "max_episode_hours": 52
+      },
+      "iforest": {
+        "scored_rows": 0,
+        "elevated_or_higher_rate": null,
+        "extreme_rate": null,
+        "episodes": 0,
+        "mean_episode_hours": null,
+        "max_episode_hours": null
+      },
+      "combined": {
+        "scored_rows": 34658,
+        "elevated_or_higher_rate": 0.010012118414218939,
+        "extreme_rate": 0.0010098678515782793,
+        "episodes": 134,
+        "mean_episode_hours": 2.888059701492537,
+        "max_episode_hours": 52
+      },
+      "agreement_jaccard": null,
+      "top_feature_counts": {
+        "rv": 158,
+        "range": 154,
+        "ret": 34,
+        "log_volume_ratio": 1
+      },
+      "event_study": {
+        "extreme_episodes": 13,
+        "episodes_with_forward_window": 13,
+        "median_forward_rv_ratio": 1.7871279211108555,
+        "note": "Descriptive association only; ratio of next-24h realized volatility after an Extreme episode start to the split median"
+      }
+    },
+    "validation": {
+      "rows": 11832,
+      "start": "2024-01-19 00:00:00+00:00",
+      "end": "2025-05-25 23:00:00+00:00",
+      "status_counts": {
+        "ok": 11832
+      },
+      "robust": {
+        "scored_rows": 11832,
+        "elevated_or_higher_rate": 0.004056795131845842,
+        "extreme_rate": 0.0,
+        "episodes": 21,
+        "mean_episode_hours": 2.7142857142857144,
+        "max_episode_hours": 23
+      },
+      "iforest": {
+        "scored_rows": 11832,
+        "elevated_or_higher_rate": 0.011578769438810007,
+        "extreme_rate": 0.0010987153482082488,
+        "episodes": 70,
+        "mean_episode_hours": 2.8,
+        "max_episode_hours": 25
+      },
+      "combined": {
+        "scored_rows": 11832,
+        "elevated_or_higher_rate": 0.012677484787018255,
+        "extreme_rate": 0.0010987153482082488,
+        "episodes": 69,
+        "mean_episode_hours": 2.9420289855072466,
+        "max_episode_hours": 39
+      },
+      "agreement_jaccard": 0.23333333333333334,
+      "top_feature_counts": {
+        "range": 95,
+        "rv": 30,
+        "ret": 25
+      },
+      "event_study": {
+        "extreme_episodes": 9,
+        "episodes_with_forward_window": 9,
+        "median_forward_rv_ratio": 1.7911308710257057,
+        "note": "Descriptive association only; ratio of next-24h realized volatility after an Extreme episode start to the split median"
+      }
+    },
+    "holdout": {
+      "rows": 11832,
+      "start": "2025-05-26 00:00:00+00:00",
+      "end": "2026-09-30 23:00:00+00:00",
+      "status_counts": {
+        "ok": 11832
+      },
+      "robust": {
+        "scored_rows": 11832,
+        "elevated_or_higher_rate": 0.003465179175118323,
+        "extreme_rate": 8.451656524678837e-05,
+        "episodes": 19,
+        "mean_episode_hours": 2.4210526315789473,
+        "max_episode_hours": 15
+      },
+      "iforest": {
+        "scored_rows": 11832,
+        "elevated_or_higher_rate": 0.007944557133198107,
+        "extreme_rate": 0.0005916159567275186,
+        "episodes": 50,
+        "mean_episode_hours": 2.58,
+        "max_episode_hours": 32
+      },
+      "combined": {
+        "scored_rows": 11832,
+        "elevated_or_higher_rate": 0.009465855307640297,
+        "extreme_rate": 0.000676132521974307,
+        "episodes": 50,
+        "mean_episode_hours": 2.98,
+        "max_episode_hours": 32
+      },
+      "agreement_jaccard": 0.20535714285714285,
+      "top_feature_counts": {
+        "range": 55,
+        "rv": 33,
+        "ret": 24
+      },
+      "event_study": {
+        "extreme_episodes": 7,
+        "episodes_with_forward_window": 7,
+        "median_forward_rv_ratio": 2.0171675327645957,
+        "note": "Descriptive association only; ratio of next-24h realized volatility after an Extreme episode start to the split median"
+      }
+    }
+  },
+  "limitations": [
+    "No independently labeled anomalies exist: results are descriptive, not accuracy or detection-rate claims",
+    "Scores measure unusualness versus recent history; they are not crash probabilities, forecasts or signals",
+    "Forward-volatility association is evaluation-only, uses overlapping windows, and is not predictive evidence",
+    "Single asset and one hourly feed; heavy tails and regime changes shift alarm rates over time",
+    "A true anomaly regime (e.g. a prolonged crisis) is absorbed by the rolling baseline after about 30 days"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "rows": 11832,
+  "start": "2025-05-26 00:00:00+00:00",
+  "end": "2026-09-30 23:00:00+00:00",
+  "status_counts": {
+    "ok": 11832
+  },
+  "robust": {
+    "scored_rows": 11832,
+    "elevated_or_higher_rate": 0.003465179175118323,
+    "extreme_rate": 8.451656524678837e-05,
+    "episodes": 19,
+    "mean_episode_hours": 2.4210526315789473,
+    "max_episode_hours": 15
+  },
+  "iforest": {
+    "scored_rows": 11832,
+    "elevated_or_higher_rate": 0.007944557133198107,
+    "extreme_rate": 0.0005916159567275186,
+    "episodes": 50,
+    "mean_episode_hours": 2.58,
+    "max_episode_hours": 32
+  },
+  "combined": {
+    "scored_rows": 11832,
+    "elevated_or_higher_rate": 0.009465855307640297,
+    "extreme_rate": 0.000676132521974307,
+    "episodes": 50,
+    "mean_episode_hours": 2.98,
+    "max_episode_hours": 32
+  },
+  "agreement_jaccard": 0.20535714285714285,
+  "top_feature_counts": {
+    "range": 55,
+    "rv": 33,
+    "ret": 24
+  },
+  "event_study": {
+    "extreme_episodes": 7,
+    "episodes_with_forward_window": 7,
+    "median_forward_rv_ratio": 2.0171675327645957,
+    "note": "Descriptive association only; ratio of next-24h realized volatility after an Extreme episode start to the split median"
+  }
+}

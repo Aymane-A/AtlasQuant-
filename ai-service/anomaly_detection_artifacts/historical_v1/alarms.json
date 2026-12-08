@@ -1,0 +1,5504 @@
+[
+  {
+    "timestamp": "2024-02-12T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.95317900402293,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6938179461446483,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.95317900402293
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.826785115923082
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-02-13T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.45197180890808,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6816361274418447,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.45197180890808
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.707102735678182
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-02-28T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.25033869776049,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7008582911692246,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.25033869776049
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.643847666919243
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-02-28T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.285425699276037,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7074138417372662,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.285425699276037
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.20181033278043
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-02-28T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 29.71513881789946,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7660881999955405,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 29.71513881789946
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.283575302081408
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-02-28T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.053021739924832,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7341483834857861,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.053021739924832
+      },
+      {
+        "feature": "rv",
+        "robust_z": 3.4848802644716397
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-02-29T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.694722353818104,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7061839943313755,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.694722353818104
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.939588849041712
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-05T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.158829007644021,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7421402334153278,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.158829007644021
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.953975318358252
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-05T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.692861467664237,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7439519360401723,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.692861467664237
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.379846693403959
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-05T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.969444551111419,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6924194125560944,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.969444551111419
+      },
+      {
+        "feature": "rv",
+        "robust_z": 3.412751305594453
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-05T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.2379940125106765,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7112999094124074,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.2379940125106765
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.792502815474694
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-05T19:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 24.156397197648964,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7901261471822758,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 24.156397197648964
+      },
+      {
+        "feature": "ret",
+        "robust_z": -11.3401408480661
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-05T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.938633471192415,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7271989947089315,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.938633471192415
+      },
+      {
+        "feature": "rv",
+        "robust_z": 5.260898426692402
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-05T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.395306624523323,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7521270208637892,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.395306624523323
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.938471826849863
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-06T04:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.029415955422271,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7237660498646339,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.029415955422271
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.667901314673094
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-06T05:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.07487786699364,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7571268166689266,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.07487786699364
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.426121243254273
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-06T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.536418728173751,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7045481271450309,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.536418728173751
+      },
+      {
+        "feature": "range",
+        "robust_z": 3.923707960590324
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-06T09:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.5042394030920585,
+    "robust_severity": "Normal",
+    "iforest_score": 0.690714447985992,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.5042394030920585
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.111327032559346
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-06T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.244330277057525,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7608998555744818,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.244330277057525
+      },
+      {
+        "feature": "rv",
+        "robust_z": 6.820410646388757
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-06T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.165705150269413,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6849408048210573,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.165705150269413
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.4052489183061025
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-08T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.46844659531287,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6949085021785723,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.46844659531287
+      },
+      {
+        "feature": "ret",
+        "robust_z": -3.173186525453614
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-11T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.356685056854177,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7172205603440772,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.356685056854177
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.969420485382462
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-15T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.714912647015717,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7498301113956785,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.714912647015717
+      },
+      {
+        "feature": "ret",
+        "robust_z": -9.304576044940847
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-15T03:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.344134968358079,
+    "robust_severity": "Normal",
+    "iforest_score": 0.731288382597247,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.344134968358079
+      },
+      {
+        "feature": "ret",
+        "robust_z": -3.045339257497365
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-15T08:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.150023252764615,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6898860294844151,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -5.150023252764615
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.109771246535269
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-15T09:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.57504214694585,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7312266596544598,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.57504214694585
+      },
+      {
+        "feature": "rv",
+        "robust_z": 3.1805938031399092
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-15T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.121533793921564,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7466979445081615,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 7.121533793921564
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.414437677313416
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-15T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.722984892682608,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7197784890413129,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.722984892682608
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.58522562623594
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-15T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.033624124973821,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6957525039276526,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -4.033624124973821
+      },
+      {
+        "feature": "range",
+        "robust_z": 3.9416782949439404
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-20T00:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.517872059382576,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7029765133292623,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 4.517872059382576
+      },
+      {
+        "feature": "range",
+        "robust_z": 3.4511366874824674
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-20T03:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.1987049191619175,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6939044817834894,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 4.1987049191619175
+      },
+      {
+        "feature": "ret",
+        "robust_z": -3.5929678566451915
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-20T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.138003152158381,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7011476630413273,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 4.138003152158381
+      },
+      {
+        "feature": "range",
+        "robust_z": 3.1253694032500055
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-20T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.2476436944703195,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7037133101581934,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 4.2476436944703195
+      },
+      {
+        "feature": "ret",
+        "robust_z": 3.2281124864794943
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-20T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.141810990849296,
+    "robust_severity": "Normal",
+    "iforest_score": 0.698550169651353,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 4.141810990849296
+      },
+      {
+        "feature": "range",
+        "robust_z": 2.9442206988972104
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-03-20T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.499106129858339,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7205765984269509,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 4.499106129858339
+      },
+      {
+        "feature": "ret",
+        "robust_z": 3.9428771980520576
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-02T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.401807637740346,
+    "robust_severity": "Normal",
+    "iforest_score": 0.756412879607637,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.401807637740346
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.290265214915057
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-12T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.556166011200602,
+    "robust_severity": "Normal",
+    "iforest_score": 0.737511072797018,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.556166011200602
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.417419838850795
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-13T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.40734555772707,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7400378075913401,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.40734555772707
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.935772265894459
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-13T20:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 13.48354776571285,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7906929146954123,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.48354776571285
+      },
+      {
+        "feature": "ret",
+        "robust_z": -10.360601076335104
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-13T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.456553151395131,
+    "robust_severity": "Normal",
+    "iforest_score": 0.703191477355602,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 4.456553151395131
+      },
+      {
+        "feature": "ret",
+        "robust_z": 3.8468359318367185
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-13T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.241676231222541,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7527440359547275,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.241676231222541
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.911888326947033
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-13T23:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.15951564481781,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6980699254436139,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.15951564481781
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.917482134014176
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-14T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.415564933965961,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7029856424952033,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.415564933965961
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.866295486568875
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-15T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.519215172748665,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6873852921594679,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -5.519215172748665
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.468143283393577
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-17T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.244576070259518,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6867077051010858,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.244576070259518
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.756114586692022
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-19T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.435418695992252,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6989101209495726,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.435418695992252
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.0500733893964735
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-04-19T06:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.878782254736832,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7508904516948202,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.878782254736832
+      },
+      {
+        "feature": "ret",
+        "robust_z": 8.704954830481595
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-05-01T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.921750284391797,
+    "robust_severity": "Normal",
+    "iforest_score": 0.759749392157138,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.921750284391797
+      },
+      {
+        "feature": "ret",
+        "robust_z": -8.37170270329312
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-05-01T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.329622948558948,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7503056343889,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.329622948558948
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.098348564009184
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-05-01T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.33311387913559,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7606422026085267,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.33311387913559
+      },
+      {
+        "feature": "ret",
+        "robust_z": -8.0198202980695
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-05-10T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.470676736095733,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7329517697217415,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.470676736095733
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.200731159912214
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-05-15T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.229663581812026,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6885498645270409,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.229663581812026
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.213497753339705
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-05-20T23:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.582594442489557,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6931438367000987,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 7.582594442489557
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.299726701883351
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-06-12T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.668925950882471,
+    "robust_severity": "Normal",
+    "iforest_score": 0.693737866324754,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 8.668925950882471
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.662513195388516
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-06-12T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.848890275862766,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7013141101845459,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.848890275862766
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.227189265312759
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-06-24T09:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.477916609550537,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7155540029158615,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.477916609550537
+      },
+      {
+        "feature": "ret",
+        "robust_z": -9.34475869182634
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-07-04T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.472759802925918,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7264691803525032,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -13.472759802925918
+      },
+      {
+        "feature": "range",
+        "robust_z": 11.626311250316405
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-07-05T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.542752705704661,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7171397712761752,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -10.542752705704661
+      },
+      {
+        "feature": "range",
+        "robust_z": 9.992878063177617
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-07-05T04:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.900126001452378,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7299691869855268,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.900126001452378
+      },
+      {
+        "feature": "ret",
+        "robust_z": -9.994614694081216
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-07-08T08:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.60699245773937,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7216714241137718,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 13.60699245773937
+      },
+      {
+        "feature": "range",
+        "robust_z": 10.52045772650683
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-07-08T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.356868042875817,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7363642102528876,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.356868042875817
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.223220564760679
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-02T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.990093153686204,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7190070888444872,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -7.990093153686204
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.874939413825415
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T00:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.173673526592783,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7383654349345015,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.173673526592783
+      },
+      {
+        "feature": "ret",
+        "robust_z": -8.61968760595238
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T01:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 19.15669504240741,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7728044774871283,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 19.15669504240741
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.811652255730198
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T05:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.396972379720212,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7145235960361594,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.396972379720212
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.329136078881106
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T06:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 19.979509528030274,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7694132917807684,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 19.979509528030274
+      },
+      {
+        "feature": "rv",
+        "robust_z": 6.702804552599311
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.834263229272619,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7581432613449998,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.834263229272619
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.328266706297272
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T10:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.607806467192297,
+    "robust_severity": "Normal",
+    "iforest_score": 0.743777970306307,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.607806467192297
+      },
+      {
+        "feature": "rv",
+        "robust_z": 8.106366174557682
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T12:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 8.80415552399094,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7707158293286985,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.80415552399094
+      },
+      {
+        "feature": "rv",
+        "robust_z": 8.602562390711164
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T13:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 13.610262601885076,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.8007082707952478,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.610262601885076
+      },
+      {
+        "feature": "rv",
+        "robust_z": 11.598223823930752
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T14:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 13.391860485201665,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7963859928571349,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.391860485201665
+      },
+      {
+        "feature": "range",
+        "robust_z": 11.115832598410709
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.38412820332796,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7152429371086992,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.38412820332796
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.493848941236904
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.373065371001854,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7129610087737771,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.373065371001854
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.834210219368253
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.476230368670093,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7000006678591565,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.476230368670093
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.58257802475862
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.820401164413484,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7464536923864327,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.820401164413484
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.285117208998955
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.781417119261897,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.673769012046781,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.781417119261897
+      },
+      {
+        "feature": "range",
+        "robust_z": 3.430878339189324
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 14.083093325993083,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6907698718926428,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 14.083093325993083
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.134200455008221
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.976527603890682,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6479619731405669,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.976527603890682
+      },
+      {
+        "feature": "range",
+        "robust_z": 2.6722471887536825
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.963430275745354,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6389450074421015,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.963430275745354
+      },
+      {
+        "feature": "range",
+        "robust_z": 1.8893241218303523
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-05T23:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.987366909716103,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6932084684504305,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.987366909716103
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.035435821814349
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T00:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 14.281167341032578,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7677296817494923,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 14.281167341032578
+      },
+      {
+        "feature": "ret",
+        "robust_z": 8.843930753486017
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.371283033857202,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6424165515251755,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.371283033857202
+      },
+      {
+        "feature": "range",
+        "robust_z": 2.141999021516979
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.303961140906104,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6037753601005095,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 13.303961140906104
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 0.8895171389613609
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T03:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.9964546834043,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6088589913524538,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 12.9964546834043
+      },
+      {
+        "feature": "ret",
+        "robust_z": -0.8025687805250615
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T04:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.863730100225087,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6095559202481482,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 12.863730100225087
+      },
+      {
+        "feature": "ret",
+        "robust_z": -0.7703182166874378
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T05:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.528004801245077,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.645020529388705,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 12.528004801245077
+      },
+      {
+        "feature": "ret",
+        "robust_z": 1.8587749300769365
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T06:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.892468161924729,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6146583600480103,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.892468161924729
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 0.8337206974488899
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.537763591768208,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6208016987215321,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.537763591768208
+      },
+      {
+        "feature": "range",
+        "robust_z": 1.5193735947874578
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T08:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.901754427934463,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7229029624522075,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.901754427934463
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.362406807485703
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T09:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.738351893806398,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6231632966948082,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.738351893806398
+      },
+      {
+        "feature": "range",
+        "robust_z": 1.5460986675489643
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T10:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.991327685305727,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6184670804952408,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.991327685305727
+      },
+      {
+        "feature": "range",
+        "robust_z": 0.8450226298376926
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T11:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.001134705380885,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6057409348221721,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.001134705380885
+      },
+      {
+        "feature": "range",
+        "robust_z": 0.7089924685169148
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-06T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.648000265098701,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6859187753188646,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.648000265098701
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.896769183511324
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-08T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.642513974025141,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7014362556156456,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.642513974025141
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.631007527743476
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-08T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.684715148076489,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7046065714400375,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.684715148076489
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.995900984055322
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-08T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.499636217170096,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7117314366266542,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.499636217170096
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.82389884132368
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-08T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.870855696160246,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6901901331445797,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.870855696160246
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.465346947627892
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-12T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.044744835611095,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7415722501154218,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.044744835611095
+      },
+      {
+        "feature": "ret",
+        "robust_z": 8.807665920587304
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-13T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.797203012852606,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6777888002907875,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.797203012852606
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.93572172538679
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-08-27T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.98293774908551,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7160267640516073,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.98293774908551
+      },
+      {
+        "feature": "ret",
+        "robust_z": -3.9210653462243505
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-09-06T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.224980918961664,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6940530884637952,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.224980918961664
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.964500325246693
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-10-15T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.922887755086721,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7005008183301349,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.922887755086721
+      },
+      {
+        "feature": "ret",
+        "robust_z": 8.60499720771141
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-10-15T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.21077498650833,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7558600450375843,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.21077498650833
+      },
+      {
+        "feature": "ret",
+        "robust_z": -10.524028650611827
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-11-01T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.468302634985603,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6930370016444425,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.468302634985603
+      },
+      {
+        "feature": "ret",
+        "robust_z": -8.910977287912834
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-11-06T00:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.310210419609236,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6804452227110684,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.310210419609236
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.89016795316219
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-11-06T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.89803553599928,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7123898045122408,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.89803553599928
+      },
+      {
+        "feature": "ret",
+        "robust_z": 8.690774357512378
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-11-06T03:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.56125277287389,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6897387434388884,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.56125277287389
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.5276143315504696
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-11-13T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.503222819125048,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6959290868746437,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.503222819125048
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.96896087163554
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-11-13T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.859440450554747,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7042765893302548,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -8.859440450554747
+      },
+      {
+        "feature": "range",
+        "robust_z": 8.240699800616026
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-11-14T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.643304586288174,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6866790832484521,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.643304586288174
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.881519457659862
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-12-05T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.396193046232302,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7261878287587993,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.396193046232302
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.348392408886884
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-12-05T03:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.497412977562876,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6762308472852178,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.497412977562876
+      },
+      {
+        "feature": "ret",
+        "robust_z": 3.955713536790113
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-12-05T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.26917933509408,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6755116543547778,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -5.26917933509408
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.937550991739187
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2024-12-05T22:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 21.82059436015948,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7612949269272521,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 21.82059436015948
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.796332605355727
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-07T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.177586050436348,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6995668943648417,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.177586050436348
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.676141226547495
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-19T23:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.59209275107216,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6933539200681225,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.59209275107216
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.916812557204733
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-20T06:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 18.934072468272273,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7702240473551711,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 18.934072468272273
+      },
+      {
+        "feature": "ret",
+        "robust_z": 13.881873032016324
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-20T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.283916099329227,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6723138175372573,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.283916099329227
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.662578098545125
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-20T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.099011923898042,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6859168816991958,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.099011923898042
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.745849263869146
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-20T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.950177434716449,
+    "robust_severity": "Normal",
+    "iforest_score": 0.735934109153621,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.950177434716449
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.815291284880735
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-20T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.542367680291443,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7224284320480994,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.542367680291443
+      },
+      {
+        "feature": "rv",
+        "robust_z": 5.591221093021154
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-20T17:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 16.455166035231926,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7954901581858077,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 16.455166035231926
+      },
+      {
+        "feature": "ret",
+        "robust_z": -10.098446016172787
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-01-23T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.466009758448928,
+    "robust_severity": "Normal",
+    "iforest_score": 0.702989462456616,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.466009758448928
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.349960625714933
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-03T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.355163332293712,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7544041265880549,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.355163332293712
+      },
+      {
+        "feature": "ret",
+        "robust_z": -8.849907730411681
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-03T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.052378289615753,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6882806020475037,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.052378289615753
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 3.1077605383140368
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-03T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.353209503120453,
+    "robust_severity": "Normal",
+    "iforest_score": 0.696397086079304,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.353209503120453
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.346345960248514
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-03T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.0930382332506925,
+    "robust_severity": "Normal",
+    "iforest_score": 0.736819482977232,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.0930382332506925
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.116477876418334
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-03T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.413781466419672,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6752570639460782,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 5.413781466419672
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.162984296768644
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-25T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.155421636367025,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7302959814141589,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.155421636367025
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.7926180989203395
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-26T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.019446822678225,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7152985420237487,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.019446822678225
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.4403892307534045
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-28T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.83260967234442,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7284885094191527,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.83260967234442
+      },
+      {
+        "feature": "ret",
+        "robust_z": -9.361038897822755
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-02-28T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.174839181384344,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7195728241866483,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.174839181384344
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 3.4330169834961763
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-02T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.646002320719129,
+    "robust_severity": "Normal",
+    "iforest_score": 0.713536154797532,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.646002320719129
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.9733825330901
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-02T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.56583795082234,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7598196119257021,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.56583795082234
+      },
+      {
+        "feature": "ret",
+        "robust_z": 12.51066424645398
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-02T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.157646606011204,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7564323331078624,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.157646606011204
+      },
+      {
+        "feature": "ret",
+        "robust_z": 9.200618215761015
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-03T14:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 13.437089179678917,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.769655410274851,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -13.437089179678917
+      },
+      {
+        "feature": "range",
+        "robust_z": 11.290295761299186
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-03T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.162233495199857,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7408624720309055,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -10.162233495199857
+      },
+      {
+        "feature": "range",
+        "robust_z": 8.897312207013352
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-04T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.94388499834548,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7452410254060359,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -8.94388499834548
+      },
+      {
+        "feature": "range",
+        "robust_z": 8.847260030507321
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-04T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.293818710337345,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6846384252347013,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.293818710337345
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.56768267699709
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-07T00:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 16.68460779535809,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7631916886205157,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 16.68460779535809
+      },
+      {
+        "feature": "ret",
+        "robust_z": -14.217123442413001
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-07T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.981118120117856,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7366657110218279,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.981118120117856
+      },
+      {
+        "feature": "ret",
+        "robust_z": 8.851109962806724
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-03-07T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.269469889462098,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7102378417405734,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -6.269469889462098
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.8299869731414855
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-04-02T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.483151199959979,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7045683879912131,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.483151199959979
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 3.984635960556626
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-04-07T06:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.323528111377472,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7257936646067847,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.323528111377472
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.6286109315981765
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-04-07T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.641120548565313,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6816881879800472,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.641120548565313
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.335489398899256
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-04-07T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.987087068099392,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7136419107285817,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.987087068099392
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.426468622662966
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-04-09T17:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 17.24527909449999,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7672709462565465,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 17.24527909449999
+      },
+      {
+        "feature": "ret",
+        "robust_z": 12.687640809707398
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-04-10T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.613893512911634,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7161332750429769,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.613893512911634
+      },
+      {
+        "feature": "ret",
+        "robust_z": -8.200407277700656
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-04-22T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.541645608776827,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6994751694802374,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.541645608776827
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.6911877470901056
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-05-21T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.33538988961844,
+    "robust_severity": "Normal",
+    "iforest_score": 0.700419015750318,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.33538988961844
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.980224260592426
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "validation"
+  },
+  {
+    "timestamp": "2025-07-10T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.16691649242551,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7234061547883038,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.16691649242551
+      },
+      {
+        "feature": "ret",
+        "robust_z": 11.380062954041849
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-08-14T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.592166758712645,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6940203387656516,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.592166758712645
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.611291420430615
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-08-22T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.640687102047186,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7255676526181083,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.640687102047186
+      },
+      {
+        "feature": "ret",
+        "robust_z": 12.069033062474288
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-08-24T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 16.635420044696534,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7241187969818659,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 16.635420044696534
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.793081787024417
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-10-10T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 17.08449142607581,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7188879446152754,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 17.08449142607581
+      },
+      {
+        "feature": "ret",
+        "robust_z": -9.457213193473148
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-10-10T21:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 60.83513675637929,
+    "robust_severity": "Extreme",
+    "iforest_score": 0.7183778599377721,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 60.83513675637929
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 5.543845633154059
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-10-10T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.082927781439553,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6669627573298503,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.082927781439553
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 4.169094005121796
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-10-21T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.61618628090249,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7125624254201016,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.61618628090249
+      },
+      {
+        "feature": "ret",
+        "robust_z": 11.326240006100603
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-10-30T04:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.466024019198696,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6864645902207813,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.466024019198696
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.885385741419696
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-11-20T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.5563807820024715,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6878712477780715,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -6.5563807820024715
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.816016204817955
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-11-21T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.409596894630155,
+    "robust_severity": "Normal",
+    "iforest_score": 0.738539670350773,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.409596894630155
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.181695631818311
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-11-21T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.105614309385572,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7237827369854661,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.105614309385572
+      },
+      {
+        "feature": "ret",
+        "robust_z": 3.344027867988742
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-11-21T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.442071829342182,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7161395949753936,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -6.442071829342182
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.853851726655843
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-11-21T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.676436694333361,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7212593969234021,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.676436694333361
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.55624632017108
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-01T00:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.096124148037108,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7392377132659794,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -10.096124148037108
+      },
+      {
+        "feature": "range",
+        "robust_z": 9.058969130119321
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-01T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.885666531022156,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6908298167453102,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.885666531022156
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.177110198017329
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-09T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.412446615497252,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6971104372223955,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.412446615497252
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.01369580164497
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-12T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.959375410088091,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7153795991554234,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -6.959375410088091
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.848131111955908
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-17T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.438473112374225,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6973463048073003,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 6.438473112374225
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.975932939572428
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-17T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.075817439326434,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7361922410159142,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.075817439326434
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.7144827700883125
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-18T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.362546727865686,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6822797192278406,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.362546727865686
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.951074525809209
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2025-12-26T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.100697700739523,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6746019209783656,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 7.100697700739523
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.824365054250399
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-13T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.046864668595594,
+    "robust_severity": "Normal",
+    "iforest_score": 0.690813646456632,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.046864668595594
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.573117393299556
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-21T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.776367858819697,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7009773794452061,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -13.776367858819697
+      },
+      {
+        "feature": "range",
+        "robust_z": 11.929099277564005
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-21T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.530720229725121,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6864053151160339,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 9.530720229725121
+      },
+      {
+        "feature": "range",
+        "robust_z": 8.92903336045389
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-29T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.201016589274445,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7187565402983674,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.201016589274445
+      },
+      {
+        "feature": "ret",
+        "robust_z": -10.177613312300869
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-30T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.337336281371066,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7350868500784189,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.337336281371066
+      },
+      {
+        "feature": "ret",
+        "robust_z": -8.627659255179108
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-31T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.265442960949715,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6800520393363326,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.265442960949715
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.379084839562971
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-31T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.788060465092746,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7124623506258488,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.788060465092746
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.520292213836079
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-01-31T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 15.085916561145401,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.715150534492159,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 15.085916561145401
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.426726636505579
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-03T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.640361779650908,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7285274548906814,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -8.640361779650908
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.63476241661001
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-03T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.82361997328249,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7181672743016881,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 8.82361997328249
+      },
+      {
+        "feature": "range",
+        "robust_z": 8.376092442945197
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-03T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.385427796685949,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7108600356374494,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 7.385427796685949
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.282429696843078
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-04T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.497267628018045,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6836869612401721,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 5.497267628018045
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.033198078149983
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-05T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.04331820128139,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7483744096144207,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.04331820128139
+      },
+      {
+        "feature": "ret",
+        "robust_z": -9.081402753151673
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-05T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.22433226539752,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7305990075577143,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -10.22433226539752
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.512733215631628
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-05T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.663957731071472,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7588703674642937,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.663957731071472
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.395266596742415
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-05T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.5472144599479645,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6940804850782215,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.5472144599479645
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.42912860254911
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-05T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.729993535322149,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6927437070881289,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.729993535322149
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.7491729157886615
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-05T23:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.8059300745585904,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7071598498053456,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.8059300745585904
+      },
+      {
+        "feature": "ret",
+        "robust_z": -5.010840432231929
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T00:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 15.226643118224901,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7464186612045538,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 15.226643118224901
+      },
+      {
+        "feature": "rv",
+        "robust_z": 4.896250715883182
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T01:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 11.155425123586117,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7626219912214556,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 11.155425123586117
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.910328075160171
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.4606100150113015,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7146044992469708,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.4606100150113015
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.027360731918524
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T03:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.531572950353021,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6928749601981748,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.531572950353021
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.428014389280699
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T05:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.4568065779394095,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7497723756433332,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 7.4568065779394095
+      },
+      {
+        "feature": "rv",
+        "robust_z": 7.380586588162899
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T06:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.645598913792577,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7374037157166151,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.645598913792577
+      },
+      {
+        "feature": "ret",
+        "robust_z": -6.852555007993321
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T09:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.745550919247354,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7087644189690674,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.745550919247354
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.531102110531051
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.919737796979139,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6876112143725398,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.919737796979139
+      },
+      {
+        "feature": "ret",
+        "robust_z": 3.717734573544263
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.076167664235358,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7319014182586667,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 8.076167664235358
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.359386860203777
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.445246457953864,
+    "robust_severity": "Normal",
+    "iforest_score": 0.689407378093348,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.445246457953864
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.018536955311794
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.63114137703195,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7437677264917245,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.63114137703195
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.245479543035912
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.710704402429895,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7172313301249413,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.710704402429895
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.595795024931282
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.9450674015144145,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6984933269381007,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.9450674015144145
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.349563445632018
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.692506696084253,
+    "robust_severity": "Normal",
+    "iforest_score": 0.689808868389106,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 6.692506696084253
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.38069943352644
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-06T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.98851852288837,
+    "robust_severity": "Normal",
+    "iforest_score": 0.690905317561907,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 5.98851852288837
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.488610826593965
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-07T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.237976862004194,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6890561356713679,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.237976862004194
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.868193346071048
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-23T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.791905495031976,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7475400451630084,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -7.791905495031976
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.3509396956655335
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-25T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.42271722946734,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6994690047327323,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 5.42271722946734
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.3749861083155475
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-02-28T06:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.395602153019752,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7248953361820629,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -7.395602153019752
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.700634026162786
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-03-02T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 5.2312781388770695,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6818381460949812,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 5.2312781388770695
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.585175804133051
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-03-02T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.51368721299175,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7345671921019984,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.51368721299175
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.710198545476087
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-03-04T08:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.66859373416843,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6881836817256285,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 4.66859373416843
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.291525758810526
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-03-10T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.04327749534389,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7087109845389106,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.04327749534389
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.713312558966367
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-03-23T11:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.958260059599834,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7519280332962961,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.958260059599834
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.105956240868593
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-05-04T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.0567713033912,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6818860188848536,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.0567713033912
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.568251267339682
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-04T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.989478791392431,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6877730013043211,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.989478791392431
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.370503733004687
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-04T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 13.753849521306641,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7527978374107651,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.753849521306641
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.71571019989271
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-04T03:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.212076219223899,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6795707539713599,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.212076219223899
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.085333353005152
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-04T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.857361884718872,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6961338744578075,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.857361884718872
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.6738051208407825
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-05T07:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.594390196366486,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7056577946344754,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.594390196366486
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.314852409624948
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-05T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.53618372743292,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6986124947513009,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.53618372743292
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.704836971515164
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-05T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.763686071190845,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7253831915122861,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.763686071190845
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.116774486697852
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-05T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.120511340207816,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7422076190237559,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.120511340207816
+      },
+      {
+        "feature": "ret",
+        "robust_z": -9.099375006170066
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-05T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.102963162731266,
+    "robust_severity": "Normal",
+    "iforest_score": 0.69483186179944,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.102963162731266
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.987380671084721
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-05T20:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.086299067364305,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7440354890086257,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 10.086299067364305
+      },
+      {
+        "feature": "ret",
+        "robust_z": 8.375885847941833
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-05T23:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.719887091559754,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6793805598977859,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.719887091559754
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.293464805680849
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-06T04:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.05065415643945,
+    "robust_severity": "Normal",
+    "iforest_score": 0.684635270255504,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 7.05065415643945
+      },
+      {
+        "feature": "range",
+        "robust_z": 6.93090459329515
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-06T05:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 7.3561447991846345,
+    "robust_severity": "Normal",
+    "iforest_score": 0.696703753167862,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.3561447991846345
+      },
+      {
+        "feature": "rv",
+        "robust_z": 6.832101904091069
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-07T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.493873262441909,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7038248376512095,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.493873262441909
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.467368294726285
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-25T13:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 14.403532128206935,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7780508950820941,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 14.403532128206935
+      },
+      {
+        "feature": "ret",
+        "robust_z": -14.377874537419641
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-25T14:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 9.212406138717554,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7729194466467071,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 9.212406138717554
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.8733921410158265
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-26T02:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 4.544112612653633,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6900455591156693,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 4.544112612653633
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.209470266682456
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-26T03:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 7.349075338657738,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7523255834364487,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 7.349075338657738
+      },
+      {
+        "feature": "ret",
+        "robust_z": 7.189251467808308
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-06-26T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 6.936403831775742,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6999569886618768,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 6.936403831775742
+      },
+      {
+        "feature": "ret",
+        "robust_z": 4.706121959137989
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-19T15:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 27.96240602824994,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7717264427253097,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 27.96240602824994
+      },
+      {
+        "feature": "ret",
+        "robust_z": 21.0523929599846
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-20T08:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 13.827825549526693,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7511882814122158,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 13.827825549526693
+      },
+      {
+        "feature": "ret",
+        "robust_z": 13.599131748445847
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-20T09:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.639062071671376,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6307274238947449,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.639062071671376
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 3.4821442493854424
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-20T10:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.59199912676352,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6081547798726004,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.59199912676352
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.2365996143748
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-20T11:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.65003348691994,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5693783043886285,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.65003348691994
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 2.0848439689120983
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-20T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.70064177500345,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5785896679790938,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.70064177500345
+      },
+      {
+        "feature": "log_volume_ratio",
+        "robust_z": 2.2987099332694187
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-20T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.888424684091584,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6155438502398003,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.888424684091584
+      },
+      {
+        "feature": "range",
+        "robust_z": 5.469040536519623
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-20T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.559481930892188,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5710783253589566,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.559481930892188
+      },
+      {
+        "feature": "range",
+        "robust_z": 2.915100594095233
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T01:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 12.875931208370332,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7075534705142722,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 12.875931208370332
+      },
+      {
+        "feature": "ret",
+        "robust_z": 10.312594029162568
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T08:00:00+00:00",
+    "severity": "Extreme",
+    "status": "ok",
+    "robust_score": 20.622941357546548,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7651425687505153,
+    "iforest_severity": "Extreme",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 20.622941357546548
+      },
+      {
+        "feature": "range",
+        "robust_z": 19.11081739159314
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T09:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.742896887284484,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7308531675524972,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.742896887284484
+      },
+      {
+        "feature": "rv",
+        "robust_z": 10.6395039018692
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T11:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.251098981195414,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6568792553288623,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.251098981195414
+      },
+      {
+        "feature": "ret",
+        "robust_z": -7.6596029795997165
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.2155606863368,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6320533076152094,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.2155606863368
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.408241725410562
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.044486005707977,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6319708502000491,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 11.044486005707977
+      },
+      {
+        "feature": "range",
+        "robust_z": 7.695795312279606
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T14:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.95447697658247,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5964628393441678,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.95447697658247
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.131515328849301
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T15:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.861053339073207,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5808185450793393,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.861053339073207
+      },
+      {
+        "feature": "range",
+        "robust_z": 2.8701058499893257
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T16:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.846836600350292,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.582108279846145,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.846836600350292
+      },
+      {
+        "feature": "range",
+        "robust_z": 3.379647148060577
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T17:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.843409993404984,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5617797632290714,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.843409993404984
+      },
+      {
+        "feature": "range",
+        "robust_z": 1.8072909387618485
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.785764344624532,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5819662457284277,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.785764344624532
+      },
+      {
+        "feature": "range",
+        "robust_z": 4.1925725409216525
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T19:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.719976503588153,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.5599966645704567,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.719976503588153
+      },
+      {
+        "feature": "range",
+        "robust_z": 1.6427601004628485
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T21:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.815193990493615,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.6512112416822534,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.815193990493615
+      },
+      {
+        "feature": "ret",
+        "robust_z": 6.783121720217037
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-21T22:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.721202322491047,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.566171839385283,
+    "iforest_severity": "Normal",
+    "top_features": [
+      {
+        "feature": "rv",
+        "robust_z": 10.721202322491047
+      },
+      {
+        "feature": "range",
+        "robust_z": 2.65601362001282
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-08-22T05:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 11.072341303007477,
+    "robust_severity": "Elevated",
+    "iforest_score": 0.7104074837150572,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 11.072341303007477
+      },
+      {
+        "feature": "rv",
+        "robust_z": 9.751790556640131
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-09-04T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 10.01252666395326,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7040148874761684,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": -10.01252666395326
+      },
+      {
+        "feature": "range",
+        "robust_z": 8.487563612025074
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-09-11T12:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.225379720290524,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6863355743375963,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.225379720290524
+      },
+      {
+        "feature": "ret",
+        "robust_z": 5.184847156411947
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-09-15T18:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 8.416973777889792,
+    "robust_severity": "Normal",
+    "iforest_score": 0.6857568900080058,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "range",
+        "robust_z": 8.416973777889792
+      },
+      {
+        "feature": "ret",
+        "robust_z": -4.935489332779971
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-09-18T13:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.719941731558043,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7059833037094462,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 9.719941731558043
+      },
+      {
+        "feature": "range",
+        "robust_z": 9.109996871156117
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  },
+  {
+    "timestamp": "2026-09-21T08:00:00+00:00",
+    "severity": "Elevated",
+    "status": "ok",
+    "robust_score": 9.76463902965421,
+    "robust_severity": "Normal",
+    "iforest_score": 0.7108656001512516,
+    "iforest_severity": "Elevated",
+    "top_features": [
+      {
+        "feature": "ret",
+        "robust_z": 9.76463902965421
+      },
+      {
+        "feature": "range",
+        "robust_z": 9.72366635069463
+      }
+    ],
+    "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+    "split": "holdout"
+  }
+]

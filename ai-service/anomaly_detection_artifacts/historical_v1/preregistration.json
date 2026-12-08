@@ -1,0 +1,59 @@
+{
+  "config": {
+    "seed": 42,
+    "rv_hours": 24,
+    "volume_hours": 168,
+    "baseline_hours": 720,
+    "min_baseline_hours": 360,
+    "mad_floor": 1e-12,
+    "elevated_quantile": 0.99,
+    "extreme_quantile": 0.999,
+    "min_threshold_rows": 1000,
+    "iforest_trees": 200,
+    "iforest_train_hours": 8760,
+    "iforest_min_train_rows": 2000,
+    "refit_hours": 720,
+    "episode_gap_hours": 6,
+    "min_total_rows": 5000
+  },
+  "features": [
+    "ret",
+    "range",
+    "rv",
+    "log_volume_ratio"
+  ],
+  "cadence": "1H",
+  "dataset": "C:\\AtlasQuant-\\ai-service\\data\\raw\\BTCUSDT_1h_raw.csv",
+  "dataset_sha256": "97a5632c4c436077ab4d5e41f898fc55447bb6a832d680b51443953aa0e70991",
+  "split": {
+    "train": [
+      "2020-01-01 00:00:00+00:00",
+      "2024-01-18 23:00:00+00:00",
+      35496
+    ],
+    "validation": [
+      "2024-01-19 00:00:00+00:00",
+      "2025-05-25 23:00:00+00:00",
+      11832
+    ],
+    "holdout": [
+      "2025-05-26 00:00:00+00:00",
+      "2026-09-30 23:00:00+00:00",
+      11832
+    ]
+  },
+  "robust_thresholds_from_train_only": {
+    "elevated": 10.709947992522359,
+    "extreme": 32.544060587643045,
+    "rows": 34658
+  },
+  "severity": "Normal < Elevated (train 99th pct) < Extreme (train 99.9th pct); combined = higher of both",
+  "isolation_forest": "walk-forward refit; each block scored by a model fitted only on earlier hours",
+  "versions": {
+    "python": "3.13.15",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  }
+}
