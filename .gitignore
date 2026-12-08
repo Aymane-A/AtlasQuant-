@@ -108,3 +108,7 @@ htmlcov/
 # Local duplicate of the versioned frozen anomaly detector
 /ai-service/anomaly_detection_artifacts/frozen_v1/frozen/
 
+
+/ai-service/anomaly_detection_artifacts/test_tmp/
+
+/ai-service/scripts/anomaly_scientific_validation/pilot_data/pilot.csv
