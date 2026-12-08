@@ -1,0 +1,1 @@
+{"status":"PILOT_ONLY","precision_min":0.70,"recall_min":0.60,"f1_min":0.65,"fpr_max":0.05,"kappa_min":0.70,"relative_f1_gain_min":0.05,"bootstrap_block_hours":72,"bootstrap_replicates":2000,"seed":42,"min_positive_episodes":20}
