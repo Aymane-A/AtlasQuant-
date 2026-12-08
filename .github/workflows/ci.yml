@@ -83,4 +83,16 @@ jobs:
           cache-dependency-path: ai-service/requirements.txt
       # requirements.txt is a Windows pip freeze: drop the Windows-only packages.
       - run: grep -viE '^(pywinpty|colorama)==' requirements.txt > /tmp/requirements-ci.txt && pip install -r /tmp/requirements-ci.txt
-      - run: python -m pytest -q --import-mode=importlib tests
+      - name: Run AI service tests
+        env:
+          PYTEST_DISABLE_PLUGIN_AUTOLOAD: "1"
+        run: |
+          mkdir -p regime_detection_artifacts/test_tmp
+          python -m pytest -q -ra -m "not scientific" --import-mode=importlib --basetemp=regime_detection_artifacts/test_tmp/ci-${{ github.run_id }}-${{ github.run_attempt }} tests
+
+      - name: Run anomaly diagnostics tests
+        run: python -m unittest discover -s scripts -p test_anomaly_diagnostics.py -v
+
+      - name: Run scientific pilot tests
+        working-directory: ai-service/scripts/anomaly_scientific_validation
+        run: python -m unittest discover -s tests -v

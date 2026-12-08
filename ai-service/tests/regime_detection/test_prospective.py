@@ -41,13 +41,17 @@ def execute(context,date='2026-11-14 00:11',**kwargs):
     return runner.once(root,fetcher=fetch,now_fn=lambda:now,**kwargs)
 
 
+@pytest.mark.scientific
 def test_frozen_historical_reproduction_and_model():
+    assert prot.RAW.is_file(), f"Missing scientific dataset: {prot.RAW}"
     assert prot.model()['version']=='129529e9b41acd8a'
     result=prot.reproduce()
     assert result['rows']==420 and result['max_probability_error']<1e-10
 
 
+@pytest.mark.scientific
 def test_initialize_and_compatibility(tmp_path,monkeypatch):
+    assert prot.RAW.is_file(), f"Missing scientific dataset: {prot.RAW}"
     p=prot.initialize(tmp_path,pd.Timestamp('2026-11-13 17:00',tz='UTC'))
     assert p['first_day']=='2026-11-14'
     assert prot.verify(tmp_path)==p

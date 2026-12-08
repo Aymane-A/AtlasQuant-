@@ -111,9 +111,10 @@ def test_168h_window_validity_threshold_boundary():
         predict(_artifact(), bad)
 
 
-@pytest.mark.skipif(not CLEAN.exists(), reason="clean candle file not available")
+@pytest.mark.scientific
 def test_training_serving_parity():
     """The features served for a timestamp must equal the features used in training."""
+    assert CLEAN.is_file(), f"Missing scientific dataset: {CLEAN}"
     df = pd.read_csv(CLEAN, parse_dates=["timestamp"])
     full = build(df)
     t = pd.Timestamp("2025-03-14 06:00", tz="UTC")

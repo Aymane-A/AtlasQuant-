@@ -26,8 +26,9 @@ def test_embargo_on_synthetic_data():
     assert train.index.max() == start - pd.Timedelta(hours=25)
 
 
-@pytest.mark.skipif(not FEATURES_CSV.exists(), reason="features_1h.csv not built yet")
+@pytest.mark.scientific
 def test_embargo_on_real_folds():
+    assert FEATURES_CSV.is_file(), f"Missing scientific dataset: {FEATURES_CSV}"
     df = load_features()
     prev_end = None
     for name, ts, te in FOLDS:
