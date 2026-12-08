@@ -1,0 +1,170 @@
+{
+  "verdict": "NO_WINNER",
+  "selected": null,
+  "eligible": {
+    "C2": false,
+    "C3": false,
+    "C4": false,
+    "C5": false
+  },
+  "gate_checks": {
+    "C2": {
+      "mcc_gain": true,
+      "macro_f1_gain": true,
+      "bearish_recall": true,
+      "neutral_recall": false,
+      "bullish_recall": true,
+      "bonferroni_ci": true,
+      "mcc_vs_B0": true,
+      "mcc_vs_B1": true,
+      "mcc_vs_B2": true,
+      "mcc_vs_B3": true
+    },
+    "C3": {
+      "mcc_gain": true,
+      "macro_f1_gain": true,
+      "bearish_recall": false,
+      "neutral_recall": true,
+      "bullish_recall": true,
+      "bonferroni_ci": true,
+      "mcc_vs_B0": true,
+      "mcc_vs_B1": true,
+      "mcc_vs_B2": true,
+      "mcc_vs_B3": true
+    },
+    "C4": {
+      "mcc_gain": false,
+      "macro_f1_gain": false,
+      "bearish_recall": false,
+      "neutral_recall": true,
+      "bullish_recall": false,
+      "bonferroni_ci": false,
+      "mcc_vs_B0": true,
+      "mcc_vs_B1": true,
+      "mcc_vs_B2": false,
+      "mcc_vs_B3": true
+    },
+    "C5": {
+      "mcc_gain": true,
+      "macro_f1_gain": true,
+      "bearish_recall": true,
+      "neutral_recall": false,
+      "bullish_recall": true,
+      "bonferroni_ci": true,
+      "mcc_vs_B0": true,
+      "mcc_vs_B1": true,
+      "mcc_vs_B2": true,
+      "mcc_vs_B3": true
+    }
+  },
+  "n": 4412,
+  "training_n": 45525,
+  "metrics": {
+    "B0": {
+      "mcc": 0.0,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.2294887039239001
+    },
+    "B1": {
+      "mcc": 0.0,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.2294887039239001,
+      "log_loss": 1.0217836061829104,
+      "brier": 0.611954365232812
+    },
+    "B2": {
+      "mcc": 0.06890067580182414,
+      "balanced_accuracy": 0.37240513897089444,
+      "macro_f1": 0.37240339250142024
+    },
+    "B3": {
+      "mcc": 0.040548383676293605,
+      "balanced_accuracy": 0.33981130596046233,
+      "macro_f1": 0.256815311451845,
+      "log_loss": 0.9995489379817841,
+      "brier": 0.5954931377522122
+    },
+    "C1": {
+      "mcc": 0.06499317212167179,
+      "balanced_accuracy": 0.35517286971327383,
+      "macro_f1": 0.3083382467970392,
+      "log_loss": 0.9970106219713014,
+      "brier": 0.5933266362821227
+    },
+    "C2": {
+      "mcc": 0.11528978179169508,
+      "balanced_accuracy": 0.3993847364811291,
+      "macro_f1": 0.3943709191317703,
+      "log_loss": 1.063176777414713,
+      "brier": 0.6388909344822467
+    },
+    "C3": {
+      "mcc": 0.11149652197490076,
+      "balanced_accuracy": 0.3894740363912996,
+      "macro_f1": 0.38179694955764587,
+      "log_loss": 0.9970106219713014,
+      "brier": 0.5933266362821227
+    },
+    "C4": {
+      "mcc": 0.06023000279499322,
+      "balanced_accuracy": 0.35094384744791957,
+      "macro_f1": 0.2937644570841601,
+      "log_loss": 0.9935091834035596,
+      "brier": 0.5909952963318132
+    },
+    "C5": {
+      "mcc": 0.11469112094098977,
+      "balanced_accuracy": 0.3983207721036277,
+      "macro_f1": 0.39793541609385324,
+      "log_loss": 1.0695974506238612,
+      "brier": 0.6438146053133118
+    }
+  },
+  "recalls": {
+    "B0": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "B1": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "B2": [
+      0.276981852913085,
+      0.57426597582038,
+      0.2659675881792183
+    ],
+    "B3": [
+      0.007640878701050621,
+      0.9736614853195165,
+      0.03813155386081983
+    ],
+    "C1": [
+      0.06399235912129896,
+      0.9119170984455959,
+      0.08960915157292659
+    ],
+    "C2": [
+      0.3524355300859599,
+      0.4939550949913644,
+      0.3517635843660629
+    ],
+    "C3": [
+      0.15950334288443171,
+      0.7582037996545768,
+      0.25071496663489035
+    ],
+    "C4": [
+      0.039159503342884434,
+      0.9326424870466321,
+      0.08102955195424213
+    ],
+    "C5": [
+      0.27889207258834764,
+      0.5967184801381693,
+      0.31935176358436607
+    ]
+  }
+}
