@@ -47,3 +47,60 @@ docker/certs/
 backups/
 *.dump
 *.dump.sha256
+
+# ==========================================
+# AtlasQuant - Repository Hygiene
+# ==========================================
+
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Python development caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Environment secrets
+.env.*
+!.env.example
+!.env.sample
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Cloudflare local runtime
+.wrangler/
+
+# PostgreSQL prototype runtime
+/ai-service/regime_detection_artifacts/postgres_prototype/runtime/
+
+# Local dependency archives
+/oracle-arm64-audit/wheels/
+
+# Local deployment packages
+/cloudflare-regime-poc/frozen-linux.tar
+
+# Legacy local source backup
+/regime_detection_backup_20261126/
+
+# Generated temporary monitoring reports
+/ai-service/anomaly_detection_artifacts/prospective_v1/status_*.json
+
+
+# Generated regime detection test artifacts
+/ai-service/regime_detection_artifacts/test_tmp/
+
+# Generated Cloudflare test artifacts
+/cloudflare-regime-poc/test-tmp/
+
+
+# Generated Cloudflare packaging workspace
+/cloudflare-regime-poc/staged/
+
