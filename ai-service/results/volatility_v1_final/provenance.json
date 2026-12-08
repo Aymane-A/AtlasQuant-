@@ -1,0 +1,27 @@
+﻿{
+    "model":  "har-lad-v1",
+    "evaluation_date":  "2026-12-08",
+    "source_commit":  "87e6ab5663d9104d6bc1069f11eca8c9e5b2c69f",
+    "protocol_version":  "1.9.2",
+    "gate3_verdict":  "PASS",
+    "live_only_verdict":  "PASS",
+    "product_status":  "INFORMATION_INDICATOR_ONLY",
+    "model_sha256":  "7d5796e6d4493e60ab6e55c621ad97123f1716c79f3335e6ef4d159ac3e14449",
+    "monitoring_continues":  true,
+    "automatic_trading_authorized":  false,
+    "retraining":  false,
+    "input_hashes":  [
+                         {
+                             "sha256":  "82e5a9785b79f407a31bc60d5af619e1f6212c336e6d334550825347a86f5098",
+                             "file":  "candles.csv"
+                         },
+                         {
+                             "sha256":  "3dd0414841e00da92059a03848939b4d81749e5b902e37c03b98db9e12e46978",
+                             "file":  "forecasts.csv"
+                         },
+                         {
+                             "sha256":  "5d179a5741466cbdd18a3b8df71760f135b70b4c5d1fcafcc44cabc2dc32420b",
+                             "file":  "run_log.csv"
+                         }
+                     ]
+}

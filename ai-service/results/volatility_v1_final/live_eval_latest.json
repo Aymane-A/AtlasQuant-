@@ -1,0 +1,39 @@
+{
+  "first_as_of": "2026-10-10T22:00:00+00:00",
+  "last_as_of": "2026-12-08T14:00:00+00:00",
+  "rows_logged": 1409,
+  "rows_live": 1373,
+  "rows_backfill": 36,
+  "rows_without_realized_yet_or_invalid": 24,
+  "availability_live": 0.9744499645138396,
+  "model_hashes": [
+    "7d5796e6d449"
+  ],
+  "rows_evaluated": 1385,
+  "span_days": 57.666666666666664,
+  "mae_har_lad": 0.0019297115702125015,
+  "mae_persistence": 0.0024392405296578337,
+  "mae_har_rv": 0.001956949056525831,
+  "improvement_vs_persistence": 0.20888836227922417,
+  "ratio_vs_har_rv": 0.9860816579652391,
+  "coverage_range_90": 0.8577617328519855,
+  "bias": -0.17412992955519702,
+  "qlike_har_lad": 0.6846216569164522,
+  "qlike_har_rv": 0.5565245345212485,
+  "share_forecast_below_realized": 0.548014440433213,
+  "improvement_vs_persistence_ci95_block24h": [
+    0.07174608943582361,
+    0.3323364137262797
+  ],
+  "improvement_vs_har_rv_ci95_block24h": [
+    -0.04066294887224153,
+    0.07485279524069158
+  ],
+  "conditions": {
+    "1_beats_persistence": true,
+    "2_not_worse_than_1.02x_har_rv": true,
+    "3_coverage_80_95": true,
+    "4_availability_95": true
+  },
+  "verdict": "PASS"
+}
