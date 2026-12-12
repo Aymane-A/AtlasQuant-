@@ -1,0 +1,25 @@
+name: M5 isolated integration probe
+on:
+  push:
+    branches: [m5-s4g-test-20261212220300795860]
+permissions:
+  contents: write
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/m5-s4g-test-20261212220300795860' && vars.M5_LIVE_ENABLED == 'false'
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Binance and exclusive record test
+        run: python probe.py
+      - name: Persist test record only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/m5-s4g-test-20261212220300795860"
+          git config user.name "m5-integration-test"
+          git config user.email "m5-test@users.noreply.github.com"
+          git add -- TEST_RECORD.json
+          git commit -m "S4G test record only"
+          git push origin HEAD:refs/heads/m5-s4g-test-20261212220300795860
