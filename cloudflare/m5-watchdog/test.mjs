@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import worker,{windowAt,valid} from './worker.mjs';
+assert.equal(windowAt(new Date('2026-12-13T01:05:00Z')),true);
+assert.equal(windowAt(new Date('2026-12-13T02:00:00Z')),false);
+assert.equal(windowAt(new Date('2026-12-13T01:46:00Z')),false);
+const r={nominal:'2026-12-13T01:00:00Z',issued:'2026-12-13T01:30:00Z',maturity:'2026-12-14T01:00:00Z',var:.03,es:.05,policy_sha256:'e6d1d01e1bb0eb6efaad2532c09c54fca7a235cc35ae2de762dac8adc90027b6',runtime_sha256:'test'};
+assert.equal(valid(r,'2026-12-13','test'),true);
+assert.equal(valid({...r,es:.01},'2026-12-13','test'),false);
+assert.equal(valid({...r,issued:'2026-12-13T02:01:00Z'},'2026-12-13','test'),false);
+assert.equal((await worker.fetch(new Request('https://test/health'),{})).status,401);
+assert.equal((await (await worker.fetch(new Request('https://test/health',{headers:{Authorization:'Bearer test'}}),{HEALTH_TOKEN:'test'})).json()).status,'DISABLED');
+console.log('8 assertions passed');
+
+import {remoteSla} from './worker.mjs';
+const originalFetch=globalThis.fetch;
+let completed='2026-12-13T01:59:00Z';
+globalThis.fetch=async url=>Response.json(String(url).includes('/jobs?')?{jobs:[{steps:[{name:'Persist append-only records',conclusion:'success',completed_at:completed}]}]}:{head_sha:'abc',path:'.github/workflows/m5-shadow-live.yml',conclusion:'success'});
+assert.equal(await remoteSla({GITHUB_REPO:'mock'}, {...r,run_id:'1',code_sha:'abc'},'2026-12-13'),true);
+completed='2026-12-13T02:01:00Z';
+assert.equal(await remoteSla({GITHUB_REPO:'mock'}, {...r,run_id:'1',code_sha:'abc'},'2026-12-13'),false);
+globalThis.fetch=originalFetch;
+console.log('2 mocked remote SLA assertions passed');

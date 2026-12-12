@@ -1,0 +1,89 @@
+{
+  "status": "PROPOSED_NOT_APPROVED",
+  "asset": "BTCUSDT Binance spot",
+  "alpha": 0.95,
+  "horizon_hours": 24,
+  "loss": "1-C(t+24)/C(t)",
+  "decision": "daily 01:00 UTC",
+  "selection": "Jan 1 and Jul 1 at 01:00 UTC; fixed until next selection",
+  "grid": [
+    "B0_250",
+    "B0_500",
+    "B0_750",
+    "B1_250",
+    "B1_500",
+    "B1_750",
+    "B2_0.94",
+    "B2_0.97",
+    "B2_0.99",
+    "B4_0.94_250",
+    "B4_0.94_500",
+    "B4_0.94_750",
+    "B4_0.97_250",
+    "B4_0.97_500",
+    "B4_0.97_750",
+    "B4_0.99_250",
+    "B4_0.99_500",
+    "B4_0.99_750"
+  ],
+  "windows_calendar_days": [
+    250,
+    500,
+    750
+  ],
+  "ewma_lambdas": [
+    0.94,
+    0.97,
+    0.99
+  ],
+  "warmup": 60,
+  "gap_hold": 3,
+  "reset": "gap > 3; clear residuals",
+  "window_valid_fraction": 0.95,
+  "inner": "three preceding 60-calendar-day blocks ending at selection date 00:00 UTC; labels mature strictly before each block end",
+  "eligibility": "98% forecast availability and 50 evaluable pairs per block; intersection of eligible configs must have 50 pairs per block",
+  "ranking": "ascending mean pinball, then mean joint score scale .05, then config ID",
+  "fallback": "none; unavailable if selection or selected forecast fails",
+  "state": "daily update with prior loss matured by nominal decision; no future labels; historical availability assumed",
+  "issuance": "actual timestamp within 60 minutes of nominal and strictly before maturity; no backfill as live",
+  "provenance": "record input hashes, code hash, selected configuration, selection cutoff, decision, issuance, forecast, missing reason; append-only unique decision key",
+  "historical_validation": "proposed July 2025 through June 2026, already historical and not globally unseen; exact data access and boundary plan require separate approval",
+  "prospective": "proposed 60 consecutive days operational assessment; 180/365 descriptive calibration; no equivalence or superiority claim",
+  "operational_gate": "98% availability, 100% finite coherent issued forecasts, zero duplicates, late issuance or provenance violations",
+  "holdout_authorized": false,
+  "prospective_authorized": false,
+  "production_authorized": false,
+  "limitations": [
+    "Policy chosen after development results; replay is not independent validation",
+    "Historical arrival times not observed",
+    "No valid confirmatory inference method established",
+    "Runtime issuance and append-only logging not implemented here"
+  ],
+  "code_sha256": {
+    "baseline": "e2f2ee38a3f888e1fc1d3acb620990d8141e8b7df235ebfaea9fde4fdcc1f414",
+    "protocol": "4c7b211fd98faf61683537fe349c3b149704e86656c43bdd8de428d52803d17c"
+  },
+  "source_manifests": {
+    "closure": {
+      "COMMON_PAIRS.csv": "4756ce6abb0f2eb0ce42bd7bd57e66cfe7c48c3a680dccf2e4507539a37f8e04",
+      "FINAL_REPORT.json": "7dbdb63e1830bbd73d2b98be70869585404b32ef7b9c2b7dde404d5356c806ed",
+      "SCIENTIFIC_REPORT.md": "1dcf68608485b49d21166deebb9d9846e4154936438f12928b1eedbd7ede2c50",
+      "SOURCE_MANIFESTS.json": "7326261b0221e9be3a8fa3ffed4ed483f17b9e43edea6dfe79c781063db8b21a",
+      "STATISTICAL_RISK_PROPOSAL.json": "6a9bd6d33a0cff57a6870a2327b1273c616b2b069cce813aa3c91083c1b93881"
+    },
+    "phase1": {
+      "CLAUSE_RESOLUTION_REVIEW.json": "d122499924b21792fe6003bb73735168655f5844d314790cf8d3bdf24d143751",
+      "DEVELOPMENT_DAILY.csv": "11b14bdddcd2e114bca4d67be42fa6ae322d8457955fc04e7554166420b50891",
+      "FOLDS.json": "c55b72789ee4605b7b15ce5a4f688ad8f91fe113854397571a0d2d094483f88d",
+      "PHASE1_REPORT.json": "8a0047819a330b9d6404899418027acce027bf1d54a74efd5d633346a0617614",
+      "TESTS.json": "b7328f687e5adfc6ec0ef0d783936891906bc4c13d1d7d283e2773e1deb57406"
+    },
+    "phase2": {
+      "BASELINE_PREDICTIONS.csv": "dfe3fb5dcb85d8500fc5b48fa5e8f35fb17be856761bb3aa155d9f91e595a327",
+      "METRICS.json": "0cf004ba028b826ee05956d7ac48ddcc6e2fc5a4ab561475d4c84ab3674b5943",
+      "PHASE2_REPORT.json": "900bcf3ff2f7cb714aa434a48307fb31001087d56ae5e3e8e94a156f711fea29",
+      "SELECTION.json": "db67451ac169ac6507204a27340c79f6ed83ef029ba2b96cc36620c8a9c9e78f",
+      "TESTS.json": "1a4b93b6936da19dd41ff4d4d4f8dbe657ed9787c83bf9b825bbb9b26f3c819f"
+    }
+  }
+}

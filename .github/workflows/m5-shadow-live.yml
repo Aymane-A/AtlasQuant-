@@ -1,0 +1,48 @@
+name: M5 shadow live (approval required)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [once, settle]
+        default: once
+permissions:
+  contents: read
+concurrency:
+  group: m5-shadow-live
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: ${{ vars.M5_LIVE_ENABLED == 'true' }}
+    runs-on: windows-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    env:
+      M5_LIVE_ENABLED: ${{ vars.M5_LIVE_ENABLED }}
+      M5_MODE: ${{ inputs.mode }}
+      M5_START_DATE: ${{ vars.M5_START_DATE }}
+      M5_SHADOW_APPROVED: ${{ vars.M5_SHADOW_APPROVED }}
+      M5_LEDGER: ${{ github.workspace }}/m5-ledger
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: code
+      - uses: actions/checkout@v4
+        with:
+          ref: m5-shadow-log
+          path: m5-ledger
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.15'
+      - name: Install locked dependencies
+        working-directory: code/ai-service
+        run: python -m pip install -r src/risk_management/m5_shadow_config/requirements.txt
+      - name: Verify and run shadow
+        working-directory: code/ai-service
+        run: python -B -m src.risk_management.m5_shadow_runtime $env:M5_MODE
+      - name: Persist append-only records
+        if: always()
+        working-directory: code
+        run: python -B ai-service/src/risk_management/m5_remote_persist.py "$env:M5_LEDGER"

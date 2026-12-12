@@ -1,0 +1,39 @@
+{
+  "policy_sha256": "e6d1d01e1bb0eb6efaad2532c09c54fca7a235cc35ae2de762dac8adc90027b6",
+  "code": {
+    "src.risk_management.m5_phase2": "e2f2ee38a3f888e1fc1d3acb620990d8141e8b7df235ebfaea9fde4fdcc1f414",
+    "src.risk_management.m5_statistical_protocol": "4c7b211fd98faf61683537fe349c3b149704e86656c43bdd8de428d52803d17c",
+    "src.risk_management.m5_phase1": "6ddd5a8fbfa393a49ef5275c0f60103889899b9dcbb91694d5fc6f788eb3f869"
+  },
+  "environment": {
+    "arch": "9.0.0",
+    "cloudpickle": "3.1.3",
+    "colorama": "0.4.6",
+    "formulaic": "1.2.2",
+    "iniconfig": "2.3.1",
+    "interface_meta": "2.0.1",
+    "joblib": "1.6.0",
+    "narwhals": "2.31.0",
+    "numpy": "2.5.4",
+    "packaging": "26.4",
+    "pandas": "3.0.6",
+    "patsy": "1.0.3",
+    "pip": "26.2.1",
+    "pluggy": "1.7.0",
+    "Pygments": "2.21.0",
+    "pytest": "9.1.1",
+    "python-dateutil": "4.0.0",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "threadpoolctl": "3.8.0",
+    "typing_extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "wrapt": "2.6.0.dev1"
+  },
+  "runtime_sha256": "7bd599077245623fd49425e0f14c20cefa92bbf21d4fb1226dd906fcc63bf2c4",
+  "selection_sha256": "1c146780707521cf9e63d20bc7c6959528441630fc3a8520b84a126c2c6d806d",
+  "history_sha256": "cb5ea5ebd4098a809a1cdc4da16cdd36cd60c11a6d474f9c05f0c60c32b88691",
+  "history_end": "2026-10-01 00:00:00+00:00",
+  "prospective_authorized": false
+}
