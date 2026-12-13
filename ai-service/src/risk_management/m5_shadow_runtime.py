@@ -1,5 +1,5 @@
 """M5 shadow only. No orders, no production endpoints. UTC throughout."""
-import argparse, hashlib, json, math, os, time, urllib.request, urllib.parse
+import argparse, hashlib, json, math, os, time, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 import importlib.metadata as md
@@ -9,6 +9,9 @@ from . import m5_phase2 as b, m5_statistical_protocol as s, m5_phase1 as f
 BASE=Path(__file__).resolve().parent/'m5_shadow_config'
 LEDGER=Path(os.environ.get('M5_LEDGER','risk_management_artifacts/m5_shadow'))
 H=3600000
+SOURCE_ENDPOINT="https://data-api.binance.vision"
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*args,**kwargs): return None
 
 def need(ok,msg):
     if not ok: raise RuntimeError(msg)
@@ -26,10 +29,24 @@ def append(root,kind,key,obj):
     return p
 
 def get(path,params=None):
-    url='https://api.binance.com'+path+'?'+urllib.parse.urlencode(params or {})
+    url=SOURCE_ENDPOINT+path+'?'+urllib.parse.urlencode(params or {})
+    need(os.environ.get("M5_DATA_ACCESS_APPROVED")=="true","provider access approval required")
+    opener=urllib.request.build_opener(NoRedirect())
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(url,timeout=30) as r: return json.load(r)
+            with opener.open(url,timeout=30) as r: return json.load(r)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (408, 429, 500, 502, 503, 504) or attempt==2: raise
+            delay=2**attempt
+            if exc.code==429:
+                retry=exc.headers.get('Retry-After')
+                if retry:
+                    from email.utils import parsedate_to_datetime
+                    try: delay=max(delay,int(retry))
+                    except ValueError:
+                        delay=max(delay,(parsedate_to_datetime(retry)-datetime.now(timezone.utc)).total_seconds())
+                if delay>60: raise
+            time.sleep(delay)
         except (OSError,ValueError):
             if attempt==2: raise
             time.sleep(2**attempt)
@@ -96,7 +113,7 @@ def run(cfg,start,mode="once"):
         if t<maturity or sp.exists(): continue
         anchor=pd.Timestamp(r['nominal'])-pd.Timedelta(hours=1); raw=fetch(anchor,maturity); x=frame(raw,anchor,maturity); loss=f.target(x).iloc[0]
         if not np.isfinite(loss): continue # retry missing settlement on later run
-        append(LEDGER,'settlements',p.stem,dict(loss=float(loss),settled=str(now()),forecast_sha256=sha(p),input_sha256=digest(raw.to_csv(index=False).encode())))
+        append(LEDGER,'settlements',p.stem,dict(source_endpoint=SOURCE_ENDPOINT,run_id=os.environ.get('GITHUB_RUN_ID'),code_sha=os.environ.get('GITHUB_SHA'),loss=float(loss),settled=str(now()),forecast_sha256=sha(p),input_sha256=digest(raw.to_csv(index=False).encode())))
     if mode=="settle": return
     if not nominal<=now()<=nominal+pd.Timedelta(hours=1): return
     if (LEDGER/'forecasts'/(key+'.json')).exists(): return
@@ -114,7 +131,7 @@ def run(cfg,start,mode="once"):
         need(now()<=nominal+pd.Timedelta(hours=1),'selection late'); append(LEDGER,'selections',sk,sel)
     idx,y,a=calculate(x); need(idx[-1]==day and list(a)==read(BASE/'POLICY.json')['grid'],'grid mismatch'); q,e=map(float,a[sel['selected']][-1]); need(math.isfinite(q) and math.isfinite(e) and q<=e<=1,'forecast unavailable')
     issued=now(); need(nominal<=issued<=nominal+pd.Timedelta(hours=1),'late issuance')
-    append(LEDGER,'forecasts',key,dict(nominal=str(nominal),issued=str(issued),maturity=str(nominal+pd.Timedelta(days=1)),var=q,es=e,config=sel['selected'],selection_cutoff=sk,selection_sha256=sha(sp),input_sha256=digest(raw.to_csv(index=False).encode()),policy_sha256=cfg['policy_sha256'],runtime_sha256=cfg['runtime_sha256'],missing_reason=None,run_id=os.environ.get('GITHUB_RUN_ID'),code_sha=os.environ.get('GITHUB_SHA')))
+    append(LEDGER,'forecasts',key,dict(nominal=str(nominal),issued=str(issued),maturity=str(nominal+pd.Timedelta(days=1)),var=q,es=e,config=sel['selected'],selection_cutoff=sk,selection_sha256=sha(sp),input_sha256=digest(raw.to_csv(index=False).encode()),policy_sha256=cfg['policy_sha256'],runtime_sha256=cfg['runtime_sha256'],missing_reason=None,source_endpoint=SOURCE_ENDPOINT,run_id=os.environ.get('GITHUB_RUN_ID'),code_sha=os.environ.get('GITHUB_SHA')))
 
 def main():
     p=argparse.ArgumentParser(); p.add_argument('mode',choices=['status','once','settle']); a=p.parse_args(); cfg=verify(); start=os.environ.get('M5_START_DATE','')

@@ -31,7 +31,7 @@ async function remoteSla(env,r,day){
  if(!step||!step.completed_at)return false;
  const t=Date.parse(step.completed_at);return t>=Date.parse(r.issued)&&t<=Date.parse(day+'T02:00:00Z');
 }
-async function alert(env,status){if(!env.ALERT_WEBHOOK)throw Error('ALERT_WEBHOOK missing');const r=await fetch(env.ALERT_WEBHOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(status)});if(!r.ok)throw Error('Alert delivery failed '+r.status);}
+async function alert(env,status){if(!env.ALERT_WEBHOOK)throw Error('ALERT_WEBHOOK missing');const r=await fetch(env.ALERT_WEBHOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content: "AtlasQuant M5: "+JSON.stringify(status), allowed_mentions:{parse:[]}})});if(!r.ok)throw Error('Alert delivery failed '+r.status);}
 async function check(env, dispatch=false) {
  if(env.ENABLED!=='true')return {status:'DISABLED'};
  const now=new Date(), day=now.toISOString().slice(0,10);

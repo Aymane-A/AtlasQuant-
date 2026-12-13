@@ -20,6 +20,7 @@ jobs:
       contents: write
     env:
       M5_LIVE_ENABLED: ${{ vars.M5_LIVE_ENABLED }}
+      M5_DATA_ACCESS_APPROVED: ${{ vars.M5_DATA_ACCESS_APPROVED }}
       M5_MODE: ${{ inputs.mode }}
       M5_START_DATE: ${{ vars.M5_START_DATE }}
       M5_SHADOW_APPROVED: ${{ vars.M5_SHADOW_APPROVED }}
@@ -43,6 +44,6 @@ jobs:
         working-directory: code/ai-service
         run: python -B -m src.risk_management.m5_shadow_runtime $env:M5_MODE
       - name: Persist append-only records
-        if: always()
+        if: success()
         working-directory: code
         run: python -B ai-service/src/risk_management/m5_remote_persist.py "$env:M5_LEDGER"

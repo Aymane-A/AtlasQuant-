@@ -6,7 +6,7 @@ ENABLED = "false"
 GITHUB_REPO = "Aymane-A/AtlasQuant-"
 CODE_REF = "main"
 START_DATE = ""
-RUNTIME_SHA = "7bd599077245623fd49425e0f14c20cefa92bbf21d4fb1226dd906fcc63bf2c4"
+RUNTIME_SHA = "5ca9f113e21db437023d4dcd9b756a90e7e504cd21ca360da79044144d5b9f24"
 [triggers]
 crons = ["5,15,25,35,45 1 * * *", "5 2 * * *", "0 6,12,18 * * *"]
 [observability]
