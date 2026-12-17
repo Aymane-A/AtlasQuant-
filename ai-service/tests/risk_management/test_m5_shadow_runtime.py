@@ -4,6 +4,9 @@ import numpy as np
 import pandas as pd
 from src.risk_management import m5_shadow_runtime as r
 class Tests(unittest.TestCase):
+    def test_runtime_lock(self):
+        cfg = r.verify()
+        self.assertIsInstance(cfg, dict)
     def test_ledger(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d); r.append(p,'forecasts','2026-12-13',{'a':1})

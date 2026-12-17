@@ -32,3 +32,11 @@ ai-service/models/*.json text eol=lf
 /ai-service/regime_detection_artifacts/audit/baseline.json -text
 
 ai-service/results/volatility_v1_final/** -text
+
+# M5 frozen runtime - preserve exact bytes for SHA-256 verification
+/ai-service/src/risk_management/m5_shadow_runtime.py -text
+/ai-service/src/risk_management/m5_phase1.py -text
+/ai-service/src/risk_management/m5_phase2.py -text
+/ai-service/src/risk_management/m5_statistical_protocol.py -text
+/ai-service/src/risk_management/m5_shadow_config/POLICY.json -text
+/ai-service/src/risk_management/m5_shadow_config/INITIAL_SELECTION.json -text
