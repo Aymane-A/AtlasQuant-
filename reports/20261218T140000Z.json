@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-18T14:00:00+00:00",
+  "severity": "Normal",
+  "status": "ok",
+  "robust_score": 4.740234485435153,
+  "robust_severity": "Normal",
+  "iforest_score": 0.6719103140432126,
+  "iforest_severity": "Normal",
+  "top_features": [
+    {
+      "feature": "range",
+      "robust_z": 4.740234485435153
+    },
+    {
+      "feature": "ret",
+      "robust_z": 3.027115613731699
+    }
+  ],
+  "interpretation": "Anomaly score relative to recent history; not a crash probability, forecast, or trading signal",
+  "recorded_at": "2026-12-18T15:24:11.462489+00:00",
+  "lag_hours": 0.4031840247222222,
+  "trained_through": "2026-09-30 23:00:00+00:00",
+  "in_sample": false
+}
