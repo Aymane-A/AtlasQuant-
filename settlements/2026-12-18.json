@@ -1,0 +1,9 @@
+{
+  "code_sha": "58909cab084c4fd0c20e04e5f76bbe02c1481583",
+  "forecast_sha256": "bd5b6ac855580f526e61a02632e666f174444c39baab6b720e837911f81a6a7b",
+  "input_sha256": "9a4c628e9e5d804da37cb12f581ff500f9fab38fbb9deb01a465eca52b74dd25",
+  "loss": -0.02164074290607476,
+  "run_id": "50429343386",
+  "settled": "2026-12-19 02:07:02.243451+00:00",
+  "source_endpoint": "https://data-api.binance.vision"
+}
