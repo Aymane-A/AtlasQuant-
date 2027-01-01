@@ -1,0 +1,17 @@
+{
+  "code_sha": "86f90b19db7d3f40419e612ff4e82d5ef631179d",
+  "config": "B1_500",
+  "es": 0.05131376855152077,
+  "input_sha256": "e45f8684191ca77023a3b4ae7f36b6f99e6e873dd9d13a31bfd0c682ae3f1354",
+  "issued": "2027-01-01 01:07:00.152121+00:00",
+  "maturity": "2027-01-02 01:00:00+00:00",
+  "missing_reason": null,
+  "nominal": "2027-01-01 01:00:00+00:00",
+  "policy_sha256": "e6d1d01e1bb0eb6efaad2532c09c54fca7a235cc35ae2de762dac8adc90027b6",
+  "run_id": "53066579603",
+  "runtime_sha256": "5ca9f113e21db437023d4dcd9b756a90e7e504cd21ca360da79044144d5b9f24",
+  "selection_cutoff": "2027-01-01",
+  "selection_sha256": "3573b29b4f559510d802620be1ab8066df860b613b1400fb067173e60809e093",
+  "source_endpoint": "https://data-api.binance.vision",
+  "var": 0.04150244383675242
+}
